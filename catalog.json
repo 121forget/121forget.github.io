@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-27T12:25:45.681Z",
+  "total": 8,
+  "categories": {
+    "script": {
+      "label": "脚本",
+      "description": "在本机处理文本或执行命令的脚本动作"
+    },
+    "site": {
+      "label": "网站",
+      "description": "用浏览器打开网站搜索或直达网页的动作"
+    }
+  },
+  "types": {
+    "scripts": {
+      "label": "脚本执行",
+      "short": "脚本"
+    },
+    "predicates": {
+      "label": "JavaScript 判定",
+      "short": "判定"
+    },
+    "regexps": {
+      "label": "正则表达式",
+      "short": "正则"
+    },
+    "searchers": {
+      "label": "网页搜索",
+      "short": "搜索"
+    },
+    "prompts": {
+      "label": "AI 对话",
+      "short": "AI"
+    },
+    "models": {
+      "label": "分类模型",
+      "short": "模型"
+    }
+  },
+  "items": [
+    {
+      "id": "bilibili-search",
+      "slug": "bilibili-search",
+      "name": "哔哩哔哩搜索",
+      "description": "选中关键词后在浏览器打开哔哩哔哩搜索页，适合快速查找视频教程或资料。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "搜索",
+        "视频"
+      ],
+      "featured": true,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/bilibili-search.json",
+      "detail": "在默认浏览器中打开哔哩哔哩搜索页。\r\n\r\n- 占位符：`{{selection}}` 会被替换为选中文本\r\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段。"
+    },
+    {
+      "id": "trim-empty-lines",
+      "slug": "trim-empty-lines",
+      "name": "清理空行与首尾空白",
+      "description": "逐行去除首尾空白并删除空行，适合整理复制出来的多行列表、代码片段。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "文本整理",
+        "JavaScript",
+        "办公"
+      ],
+      "featured": true,
+      "updated": "2026-12-27",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/trim-empty-lines.json",
+      "detail": "仅处理选中文本，不访问网络。\r\n\r\n- 语言：JavaScript\r\n- 建议输出方式：直接替换 或 弹窗 + 复制\r\n- 导入后在快捷方式的规则里选择动作 `清理空行与空白`（内部引用为 `script-清理空行与空白`）。"
+    },
+    {
+      "id": "github-code-search",
+      "slug": "github-code-search",
+      "name": "GitHub 代码搜索",
+      "description": "选中关键字或报错信息，一键在 GitHub 代码搜索中查找，可指定默认浏览器。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "搜索",
+        "开发"
+      ],
+      "featured": true,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/github-code-search.json",
+      "detail": "在浏览器中打开 GitHub 代码搜索。\r\n\r\n- 占位符：`{{selection}}` 会被替换为选中文本\r\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段。"
+    },
+    {
+      "id": "decrease-indent",
+      "slug": "decrease-indent",
+      "name": "减少行缩进",
+      "description": "为选中的多行文本减少一层缩进：优先去掉一个制表符（Tab），否则去掉行首 1~4 个空格，空行保持不变。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "文本整理",
+        "缩进",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/decrease-indent.json",
+      "detail": "对选中的每一行减少一级缩进：有 Tab 去掉一个 Tab，否则去掉行首最多 4 个空格；空行与原有换行符（LF / CRLF）保持不变。\n\n- 语言：JavaScript（内置引擎运行，无外部依赖）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览再手动粘贴）\n- 导入后在规则中选择动作 `减少行缩进`（内部引用为 `script-减少行缩进`），常与「增加行缩进」配对绑定快捷键。"
+    },
+    {
+      "id": "read-aloud",
+      "slug": "read-aloud",
+      "name": "朗读文本",
+      "description": "调用 Windows 系统语音合成（System.Speech）朗读选中的文字，使用默认音频设备播放。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "语音",
+        "效率",
+        "PowerShell"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "powershell"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/read-aloud.json",
+      "detail": "使用 Windows 自带的 System.Speech 语音引擎朗读选中文本，离线可用、不访问网络，朗读音色取决于系统已安装的语音包。\n\n- 语言：PowerShell\n- 建议输出方式：**无输出**（朗读过程中脚本会一直运行到读完，不输出文本）\n- 注意：外部脚本默认超时为 **10 秒**，过长段落的朗读可能被超时中断，建议选中一两句话或一小段文字朗读。\n- 导入后在规则中选择动作 `朗读文本`（内部引用为 `script-朗读文本`）。"
+    },
+    {
+      "id": "explorer-search",
+      "slug": "explorer-search",
+      "name": "使用资源管理器搜索",
+      "description": "用选中的关键词直接打开 Windows 资源管理器的本机文件搜索，无需先打开文件夹。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "搜索",
+        "系统",
+        "PowerShell"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "powershell"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/explorer-search.json",
+      "detail": "选中关键词后调用 Windows `search-ms:` 协议，在资源管理器中弹出本机搜索窗口，仅在本机执行、不访问网络。\n\n- 语言：PowerShell（使用系统自带 Windows PowerShell 即可）\n- 建议输出方式：**无输出**（脚本只弹出搜索窗口，不产生文本结果）\n- 导入后在规则中将动作绑定为 `script-使用资源管理器搜索`（或在规则的动作列表里选择「使用资源管理器搜索」）。"
+    },
+    {
+      "id": "increase-indent",
+      "slug": "increase-indent",
+      "name": "增加行缩进",
+      "description": "为选中的多行文本增加一层缩进：每个非空行行首插入 4 个空格，空行保持不变。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "文本整理",
+        "缩进",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/increase-indent.json",
+      "detail": "对选中的每个非空行行首添加 4 个空格缩进，空行与原有换行符（LF / CRLF）保持不变。\n\n- 语言：JavaScript（内置引擎运行，无外部依赖）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览再手动粘贴）\n- 导入后在规则中选择动作 `增加行缩进`（内部引用为 `script-增加行缩进`），常与「减少行缩进」配对绑定快捷键。"
+    },
+    {
+      "id": "url-codec",
+      "slug": "url-codec",
+      "name": "URL 编码 / 解码",
+      "description": "自动判断：文本含 % 时尝试 URL 解码，否则进行 URL 编码，处理带中文或特殊字符的链接参数很方便。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "URL",
+        "开发",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/url-codec.json",
+      "detail": "仅处理选中文本，不访问网络。\r\n\r\n- 语言：JavaScript（无需额外运行时）\r\n- 建议输出方式：直接替换 或 复制"
+    }
+  ]
+}

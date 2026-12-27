@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "GitHub 代码",
+      "url": "https://github.com/search?q={{selection}}&type=code"
+    }
+  ]
+}
