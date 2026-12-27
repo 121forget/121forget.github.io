@@ -1,0 +1,13 @@
+{
+  "name": "哔哩哔哩搜索",
+  "description": "选中关键词后在浏览器打开哔哩哔哩搜索页，适合快速查找视频教程或资料。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "视频"
+  ],
+  "featured": true,
+  "updated": "2026-12-27"
+}

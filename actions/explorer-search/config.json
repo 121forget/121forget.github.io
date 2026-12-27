@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "使用资源管理器搜索",
+      "lang": "powershell",
+      "script": "$ErrorActionPreference = 'Stop'\n\nif ([string]::IsNullOrWhiteSpace($selection)) {\n  throw 'Query is empty'\n}\n\n$query = [Uri]::EscapeDataString($selection.Trim())\nStart-Process -FilePath ('search-ms:query=' + $query)\n",
+      "icon": "FileMagnifyingGlass"
+    }
+  ]
+}

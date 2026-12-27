@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "B站搜索",
+      "url": "https://search.bilibili.com/all?keyword={{selection}}"
+    }
+  ]
+}

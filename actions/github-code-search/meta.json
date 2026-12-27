@@ -1,0 +1,13 @@
+{
+  "name": "GitHub 代码搜索",
+  "description": "选中关键字或报错信息，一键在 GitHub 代码搜索中查找，可指定默认浏览器。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "tags": [
+    "搜索",
+    "开发"
+  ],
+  "featured": true,
+  "updated": "2026-12-27",
+  "category": "site"
+}

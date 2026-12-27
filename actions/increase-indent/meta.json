@@ -1,0 +1,14 @@
+{
+  "name": "增加行缩进",
+  "description": "为选中的多行文本增加一层缩进：每个非空行行首插入 4 个空格，空行保持不变。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "文本整理",
+    "缩进",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-27"
+}

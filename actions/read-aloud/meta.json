@@ -1,0 +1,14 @@
+{
+  "name": "朗读文本",
+  "description": "调用 Windows 系统语音合成（System.Speech）朗读选中的文字，使用默认音频设备播放。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "语音",
+    "效率",
+    "PowerShell"
+  ],
+  "featured": false,
+  "updated": "2026-12-27"
+}

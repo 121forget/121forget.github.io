@@ -1,0 +1,14 @@
+{
+  "name": "清理空行与首尾空白",
+  "description": "逐行去除首尾空白并删除空行，适合整理复制出来的多行列表、代码片段。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "tags": [
+    "文本整理",
+    "JavaScript",
+    "办公"
+  ],
+  "featured": true,
+  "updated": "2026-12-27",
+  "category": "script"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "朗读文本",
+      "lang": "powershell",
+      "script": "$ErrorActionPreference = 'Stop'\n\nif ([string]::IsNullOrWhiteSpace($selection)) {\n  throw 'Text is empty'\n}\n\nAdd-Type -AssemblyName System.Speech\n$speaker = New-Object System.Speech.Synthesis.SpeechSynthesizer\ntry {\n  $speaker.SetOutputToDefaultAudioDevice()\n  $speaker.Speak($selection)\n} finally {\n  $speaker.Dispose()\n}\n",
+      "icon": "SpeakerHigh"
+    }
+  ]
+}
