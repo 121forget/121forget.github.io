@@ -272,19 +272,3 @@ actions/
 | `file` | 否 | 配置文件相对路径，默认 `config.json` |
 
 提交 Pull Request 时会自动运行 `npm run build:catalog` 校验：检查目录名、`schemaVersion: 1`、至少一个非空配置数组，并**拒绝任何包含非空 API Key 或 `providers` 凭证的配置**，保护你的密钥安全。审核合并后网站自动更新，全程免费。
-
-## 附：站点本地维护与免费部署
-
-本地预览站点（在网站仓库根目录执行）：
-
-```bash
-npm install
-npm run dev
-```
-
-构建输出目录为 `docs/.vitepress/dist`，两种零成本部署方式（不买域名即无任何费用）：
-
-- **Cloudflare Pages**：连接 GitHub 仓库，Framework preset 选 `None`，Build command 填 `npm run build`，输出目录填 `docs/.vitepress/dist`。自动获得免费 `*.pages.dev` 域名。
-- **GitHub Pages**：仓库已包含 `.github/workflows/deploy-pages.yml`，在 **Settings → Pages** 将 Source 设为 **GitHub Actions** 即可。自动适配 `username.github.io` 根仓库与普通仓库子路径，地址为免费的 `*.github.io`。
-
-**安装包下载链接自动跟随最新版**：构建时会通过 `scripts/fetch-release.mjs` 拉取 `121forget/RustyText` 的最新正式 Release 写入静态文件 `docs/public/release.json`；首页按钮优先读取这个本站文件，再尝试 GitHub 实时接口。若使用 GitHub Pages + 自带工作流部署，定时任务还会每小时自动重新构建刷新一次；若使用 Cloudflare Pages，则每次构建都会重新拉取最新版（也可以在 Cloudflare 的 Builds & deployments 里手动点「Retry deployment」触发刷新）。

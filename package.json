@@ -9,10 +9,12 @@
     "fetch:release": "node scripts/fetch-release.mjs",
     "dev": "node scripts/build-catalog.mjs && vitepress dev docs",
     "build": "node scripts/build-catalog.mjs && node scripts/fetch-release.mjs && vitepress build docs",
-    "preview": "vitepress preview docs"
+    "preview": "vitepress preview docs",
+    "publish": "node scripts/publish.mjs"
   },
   "devDependencies": {
     "vitepress": "^1.6.4",
-    "vue": "^3.5.13"
+    "vue": "^3.5.13",
+    "wrangler": "^4.177.0"
   }
 }
