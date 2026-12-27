@@ -10,7 +10,9 @@
     "dev": "node scripts/build-catalog.mjs && vitepress dev docs",
     "build": "node scripts/build-catalog.mjs && node scripts/fetch-release.mjs && vitepress build docs",
     "preview": "vitepress preview docs",
-    "publish": "node scripts/publish.mjs"
+    "publish": "npm run publish:cf && npm run publish:gh",
+    "publish:cf": "node scripts/publish-cf.mjs",
+    "publish:gh": "node scripts/publish.mjs"
   },
   "devDependencies": {
     "vitepress": "^1.6.4",
