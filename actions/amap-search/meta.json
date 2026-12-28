@@ -1,0 +1,13 @@
+{
+  "name": "高德地图",
+  "description": "选中地点名、地址或分类后在浏览器打开高德地图搜索结果，适合查地点、公交与周边。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "地图"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

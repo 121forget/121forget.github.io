@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "高德地图",
+      "url": "https://ditu.amap.com/search?query={{selection}}"
+    }
+  ]
+}
