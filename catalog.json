@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T14:00:16.282Z",
-  "total": 49,
+  "generatedAt": "2026-12-28T14:13:08.496Z",
+  "total": 50,
   "categories": {
     "script": {
       "label": "脚本",
@@ -107,6 +107,28 @@
       "itemCount": 1,
       "packageUrl": "packages/github-code-search.json",
       "detail": "在浏览器中打开 GitHub 代码搜索。\r\n\r\n- 占位符：`{{selection}}` 会被替换为选中文本\r\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段。"
+    },
+    {
+      "id": "amap-search",
+      "slug": "amap-search",
+      "name": "高德地图",
+      "description": "选中地点名、地址或分类后在浏览器打开高德地图搜索结果，适合查地点、公交与周边。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "搜索",
+        "地图"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/amap-search.json",
+      "detail": "在默认浏览器中打开高德地图 PC 网页版地点搜索结果。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文地点名可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `高德地图`（内部引用为 `searcher-高德地图`）绑定到习惯的触发方式。\n- 提示：搜索同名较多的地点时，建议在选中文本中带上城市名；若需固定城市，可将 URL 改为 `https://ditu.amap.com/search?query={{selection}}&city=610000`（示例为西安的行政区划代码）。\n- 依据：高德官方 URI 入口 `https://uri.amap.com/search?keyword=...` 会跳转至本动作使用的 `ditu.amap.com/search?query=...`。"
     },
     {
       "id": "hongguoduanju-search",
