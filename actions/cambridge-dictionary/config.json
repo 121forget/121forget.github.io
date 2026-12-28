@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "剑桥词典",
+      "url": "https://dictionary.cambridge.org/search/direct/?datasetsearch=english&q={{selection}}"
+    }
+  ]
+}

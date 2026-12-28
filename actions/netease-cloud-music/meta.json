@@ -1,0 +1,12 @@
+{
+  "name": "网易云音乐",
+  "description": "选中歌名、歌手或歌单关键词后在浏览器打开网易云音乐搜索页。",
+  "version": "1.0.0",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "音乐"
+  ],
+  "featured": false,
+  "updated": "2026-12-27"
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "淘宝",
+      "url": "https://s.taobao.com/search?q={{selection}}"
+    }
+  ]
+}

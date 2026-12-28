@@ -1,0 +1,12 @@
+{
+  "name": "红果短剧",
+  "description": "选中剧名或关键词后在浏览器打开红果短剧官网搜索结果页。",
+  "version": "1.0.0",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "短剧"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

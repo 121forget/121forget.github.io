@@ -1,0 +1,12 @@
+{
+  "name": "微博",
+  "description": "选中关键词后在浏览器打开微博搜索结果页，查看相关微博与话题。",
+  "version": "1.0.0",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "社交"
+  ],
+  "featured": false,
+  "updated": "2026-12-27"
+}

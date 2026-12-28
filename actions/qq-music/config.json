@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "QQ音乐",
+      "url": "https://y.qq.com/n/ryqq/search?w={{selection}}"
+    }
+  ]
+}

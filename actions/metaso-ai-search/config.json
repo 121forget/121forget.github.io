@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "秘塔AI搜索",
+      "url": "https://metaso.cn/?q={{selection}}"
+    }
+  ]
+}

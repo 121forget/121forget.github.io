@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "京东",
+      "url": "https://search.jd.com/Search?keyword={{selection}}&enc=utf-8"
+    }
+  ]
+}

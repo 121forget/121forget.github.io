@@ -1,0 +1,12 @@
+{
+  "name": "抖音搜索",
+  "description": "选中关键词后在浏览器打开抖音搜索结果页，适合快速查找短视频与话题内容。",
+  "version": "1.0.0",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "视频"
+  ],
+  "featured": false,
+  "updated": "2026-12-27"
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "红果短剧",
+      "url": "https://hongguoduanju.com/search/{{selection}}"
+    }
+  ]
+}

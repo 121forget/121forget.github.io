@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "百度学术",
+      "url": "https://xueshu.baidu.com/s?wd={{selection}}"
+    }
+  ]
+}

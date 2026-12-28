@@ -1,0 +1,12 @@
+{
+  "name": "X 搜索",
+  "description": "选中关键词后在浏览器打开 X（原 Twitter）搜索页。",
+  "version": "1.0.0",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "社区"
+  ],
+  "featured": false,
+  "updated": "2026-12-27"
+}

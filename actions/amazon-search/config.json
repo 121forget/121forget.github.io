@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "Amazon",
+      "url": "https://www.amazon.com/s?k={{selection}}"
+    }
+  ]
+}

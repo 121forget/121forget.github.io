@@ -1,0 +1,12 @@
+{
+  "name": "DOI 解析",
+  "description": "选中 DOI 标识符后在浏览器跳转到对应论文或资源的官方页面。",
+  "version": "1.0.0",
+  "category": "site",
+  "tags": [
+    "学术",
+    "解析"
+  ],
+  "featured": false,
+  "updated": "2026-12-27"
+}

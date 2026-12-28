@@ -1,0 +1,11 @@
+{
+  "name": "必应翻译",
+  "description": "选中文本后在浏览器打开必应翻译并自动填入原文，由页面自动识别语言。",
+  "version": "1.0.0",
+  "category": "site",
+  "tags": [
+    "翻译"
+  ],
+  "featured": false,
+  "updated": "2026-12-27"
+}

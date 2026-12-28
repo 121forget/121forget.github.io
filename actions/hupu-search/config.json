@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "虎扑",
+      "url": "https://bbs.hupu.com/search?q={{selection}}"
+    }
+  ]
+}

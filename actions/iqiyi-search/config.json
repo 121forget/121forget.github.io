@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "爱奇艺搜索",
+      "url": "https://so.iqiyi.com/so/q_{{selection}}"
+    }
+  ]
+}

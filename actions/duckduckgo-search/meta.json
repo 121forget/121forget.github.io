@@ -1,0 +1,12 @@
+{
+  "name": "DuckDuckGo",
+  "description": "选中关键词后在浏览器打开 DuckDuckGo 搜索页，注重隐私的网页检索。",
+  "version": "1.0.0",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "综合"
+  ],
+  "featured": false,
+  "updated": "2026-12-27"
+}

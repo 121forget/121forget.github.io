@@ -1,0 +1,12 @@
+{
+  "name": "Google",
+  "description": "选中关键词后在浏览器打开 Google 搜索结果页，适合英文与全球网页检索。",
+  "version": "1.0.0",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "综合"
+  ],
+  "featured": false,
+  "updated": "2026-12-27"
+}

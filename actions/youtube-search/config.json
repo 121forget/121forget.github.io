@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "YouTube",
+      "url": "https://www.youtube.com/results?search_query={{selection}}"
+    }
+  ]
+}

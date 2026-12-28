@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "优酷搜索",
+      "url": "https://so.youku.com/search_video/q_{{selection}}"
+    }
+  ]
+}

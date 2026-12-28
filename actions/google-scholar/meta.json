@@ -1,0 +1,12 @@
+{
+  "name": "谷歌学术",
+  "description": "选中文献标题或研究关键词后在浏览器打开 Google 学术搜索，适合查找论文与引用信息。",
+  "version": "1.0.0",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "学术"
+  ],
+  "featured": false,
+  "updated": "2026-12-27"
+}

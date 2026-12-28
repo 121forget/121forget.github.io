@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "小宇宙",
+      "url": "https://www.baidu.com/s?wd=site%3Axiaoyuzhoufm.com%20{{selection}}"
+    }
+  ]
+}

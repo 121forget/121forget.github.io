@@ -1,0 +1,12 @@
+{
+  "name": "Yandex",
+  "description": "选中关键词后在浏览器打开 Yandex 搜索页，适合检索俄文等外文资料。",
+  "version": "1.0.0",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "综合"
+  ],
+  "featured": false,
+  "updated": "2026-12-27"
+}

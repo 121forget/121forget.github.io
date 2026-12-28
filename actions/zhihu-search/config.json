@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "知乎",
+      "url": "https://www.zhihu.com/search?type=content&q={{selection}}"
+    }
+  ]
+}

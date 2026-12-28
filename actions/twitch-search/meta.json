@@ -1,0 +1,12 @@
+{
+  "name": "Twitch",
+  "description": "选中主播名或游戏名后在浏览器打开 Twitch 搜索页。",
+  "version": "1.0.0",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "视频"
+  ],
+  "featured": false,
+  "updated": "2026-12-27"
+}

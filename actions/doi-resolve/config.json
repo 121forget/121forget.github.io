@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "DOI 解析",
+      "url": "https://doi.org/{{selection}}"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "喜马拉雅听",
+  "description": "选中专辑、有声书或主播名称后在浏览器打开喜马拉雅搜索页。",
+  "version": "1.0.0",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "音频"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

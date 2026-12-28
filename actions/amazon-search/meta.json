@@ -1,0 +1,12 @@
+{
+  "name": "Amazon",
+  "description": "选中商品名称或关键词后在浏览器打开 Amazon 商品搜索页。",
+  "version": "1.0.0",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "购物"
+  ],
+  "featured": false,
+  "updated": "2026-12-27"
+}

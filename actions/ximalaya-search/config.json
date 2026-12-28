@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "喜马拉雅听",
+      "url": "https://www.ximalaya.com/search/{{selection}}"
+    }
+  ]
+}

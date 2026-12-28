@@ -1,0 +1,12 @@
+{
+  "name": "Spotify",
+  "description": "选中歌曲、歌手或专辑名后在浏览器打开 Spotify 网页版搜索页。",
+  "version": "1.0.0",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "音乐"
+  ],
+  "featured": false,
+  "updated": "2026-12-27"
+}

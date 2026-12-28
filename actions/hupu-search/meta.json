@@ -1,0 +1,12 @@
+{
+  "name": "虎扑",
+  "description": "选中关键词后在浏览器打开虎扑论坛搜索页，查找帖子与讨论。",
+  "version": "1.0.0",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "社区"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

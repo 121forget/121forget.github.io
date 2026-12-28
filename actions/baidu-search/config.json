@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "百度",
+      "url": "https://www.baidu.com/s?wd={{selection}}"
+    }
+  ]
+}

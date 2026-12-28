@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "有道词典",
+      "url": "https://dict.youdao.com/result?word={{selection}}&lang=en"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "QQ音乐",
+  "description": "选中歌名或歌手关键词后在浏览器打开 QQ 音乐搜索页。",
+  "version": "1.0.0",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "音乐"
+  ],
+  "featured": false,
+  "updated": "2026-12-27"
+}

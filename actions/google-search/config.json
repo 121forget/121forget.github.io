@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "Google",
+      "url": "https://www.google.com/search?q={{selection}}"
+    }
+  ]
+}

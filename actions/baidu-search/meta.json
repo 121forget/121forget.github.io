@@ -1,0 +1,12 @@
+{
+  "name": "百度",
+  "description": "选中关键词后在浏览器打开百度搜索结果页，适合中文网页检索。",
+  "version": "1.0.0",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "综合"
+  ],
+  "featured": false,
+  "updated": "2026-12-27"
+}
