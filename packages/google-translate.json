@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "Google 翻译",
+      "url": "https://translate.google.com/?sl=auto&tl=zh-CN&text={{selection}}&op=translate"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "微博",
+      "url": "https://s.weibo.com/weibo?q={{selection}}"
+    }
+  ]
+}

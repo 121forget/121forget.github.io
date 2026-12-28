@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "Reverso Context",
+      "url": "https://context.reverso.net/translation/english-chinese/{{selection}}"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "腾讯视频",
+      "url": "https://v.qq.com/x/search/?q={{selection}}"
+    }
+  ]
+}

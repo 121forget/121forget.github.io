@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "Spotify",
+      "url": "https://open.spotify.com/search/{{selection}}"
+    }
+  ]
+}

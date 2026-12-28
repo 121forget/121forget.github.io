@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "Reddit",
+      "url": "https://www.reddit.com/search/?q={{selection}}"
+    }
+  ]
+}

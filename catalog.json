@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:54:35.795Z",
-  "total": 8,
+  "generatedAt": "2026-12-28T13:53:44.896Z",
+  "total": 49,
   "categories": {
     "script": {
       "label": "脚本",
@@ -109,6 +109,337 @@
       "detail": "在浏览器中打开 GitHub 代码搜索。\r\n\r\n- 占位符：`{{selection}}` 会被替换为选中文本\r\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段。"
     },
     {
+      "id": "hongguoduanju-search",
+      "slug": "hongguoduanju-search",
+      "name": "红果短剧",
+      "description": "选中剧名或关键词后在浏览器打开红果短剧官网搜索结果页。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "短剧"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/hongguoduanju-search.json",
+      "detail": "在默认浏览器中打开红果短剧官网的搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码；红果搜索使用路径参数 `/search/<关键词>`，中文剧名与关键词经编码后可正常识别（已实测）。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `红果短剧`（内部引用为 `searcher-红果短剧`）绑定到习惯的触发方式。\n- 官网备用域名为 `novelquickapp.com`，如需切换可将 `hongguoduanju.com` 替换之；网页版支持浏览与试看，完整观看与记录同步建议使用红果短剧 App。"
+    },
+    {
+      "id": "hupu-search",
+      "slug": "hupu-search",
+      "name": "虎扑",
+      "description": "选中关键词后在浏览器打开虎扑论坛搜索页，查找帖子与讨论。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "社区"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/hupu-search.json",
+      "detail": "在默认浏览器中打开虎扑论坛（bbs.hupu.com）搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文关键词可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `虎扑`（内部引用为 `searcher-虎扑`）绑定到习惯的触发方式。\n- 该入口主要检索论坛帖子；可在结果页按分区、时间或排序进一步筛选，追加 `&sortby=general` 为综合排序。"
+    },
+    {
+      "id": "ximalaya-search",
+      "slug": "ximalaya-search",
+      "name": "喜马拉雅听",
+      "description": "选中专辑、有声书或主播名称后在浏览器打开喜马拉雅搜索页。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "音频"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/ximalaya-search.json",
+      "detail": "在默认浏览器中打开喜马拉雅（喜马拉雅听）搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文关键词可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `喜马拉雅听`（内部引用为 `searcher-喜马拉雅听`）绑定到习惯的触发方式。\n- 搜索结果涵盖专辑、声音与主播；部分内容与完整播放可能要求登录，站点偶尔触发人机校验。"
+    },
+    {
+      "id": "xiaoyuzhou-search",
+      "slug": "xiaoyuzhou-search",
+      "name": "小宇宙",
+      "description": "选中播客名、单集或关键词后，通过百度限定 xiaoyuzhoufm.com 域查找小宇宙播客内容。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "播客"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/xiaoyuzhou-search.json",
+      "detail": "在默认浏览器中检索小宇宙（xiaoyuzhoufm.com）的公开播客页面。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码；`site:xiaoyuzhoufm.com` 为固定站内限定条件，检索结果来自百度索引的小宇宙播客与单集页面。\n- 背景：小宇宙官网目前未开放公开网页版站内搜索（`www.xiaoyuzhoufm.com/search` 返回 404，`/web` 跳转至 App 下载页），因此采用搜索引擎站内限定方式实现等效查找。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `小宇宙`（内部引用为 `searcher-小宇宙`）绑定到习惯的触发方式。\n- 如需在小宇宙 App 内搜索与收听，请直接使用 App；若希望更换为其他搜索引擎的站内限定，可将域名与参数替换为 `https://www.google.com/search?q=site%3Axiaoyuzhoufm.com%20{{selection}}`。"
+    },
+    {
+      "id": "cnki-search",
+      "slug": "cnki-search",
+      "name": "知网",
+      "description": "选中论文标题、关键词或作者后在浏览器打开中国知网（CNKI）主题检索结果页。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "学术"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/cnki-search.json",
+      "detail": "在默认浏览器中打开中国知网 KNS8s 主题检索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文关键词可直接划选使用。\n- 默认按「主题」检索（`kw`）；如需按其他字段检索，可在 URL 后追加 `&korder=AU`（作者）、`&korder=TI`（篇名）、`&korder=KY`（关键词）、`&korder=AB`（摘要）等。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `知网`（内部引用为 `searcher-知网`）绑定到习惯的触发方式。\n- 查看题录与摘要通常无需登录；下载全文或查看完整摘要需校园网 IP 或机构账号授权，频繁检索可能触发人机验证。"
+    },
+    {
+      "id": "iqiyi-search",
+      "slug": "iqiyi-search",
+      "name": "爱奇艺搜索",
+      "description": "选中片名或关键词后在浏览器打开爱奇艺搜索页，适合快速查找影视剧与综艺。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "视频"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/iqiyi-search.json",
+      "detail": "在默认浏览器中打开爱奇艺搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码后拼入搜索路径。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `爱奇艺搜索`（内部引用为 `searcher-爱奇艺搜索`）绑定到习惯的触发方式。"
+    },
+    {
+      "id": "baidu-search",
+      "slug": "baidu-search",
+      "name": "百度",
+      "description": "选中关键词后在浏览器打开百度搜索结果页，适合中文网页检索。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "综合"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/baidu-search.json",
+      "detail": "在默认浏览器中打开百度搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文关键词可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `百度`（内部引用为 `searcher-百度`）绑定到习惯的触发方式。\n- 支持百度检索语法，如 `site:example.com 关键词`、`\"精确短语\"`、`关键词 filetype:pdf`；也可在 URL 后追加 `&rn=50` 增加每页结果数。"
+    },
+    {
+      "id": "baidu-baike",
+      "slug": "baidu-baike",
+      "name": "百度百科",
+      "description": "选中词条名后在浏览器打开百度百科搜索页，适合快速查询人物、地点与概念解释。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "知识"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/baidu-baike.json",
+      "detail": "在默认浏览器中打开百度百科搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文关键词可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `百度百科`（内部引用为 `searcher-百度百科`）绑定到习惯的触发方式。\n- 若想直达同名词条页面，可将 URL 改为 `https://baike.baidu.com/item/{{selection}}`；当前使用搜索页以兼容不存在或存在多个义项的词条。"
+    },
+    {
+      "id": "baidu-map",
+      "slug": "baidu-map",
+      "name": "百度地图",
+      "description": "选中地点或地址后在浏览器打开百度地图地点搜索，适合快速查位置与周边信息。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "地图",
+        "出行"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/baidu-map.json",
+      "detail": "在默认浏览器中打开百度地图地点搜索结果。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文地点名可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `百度地图`（内部引用为 `searcher-百度地图`）绑定到习惯的触发方式。\n- 提示：搜索同名较多的地点时，建议在选中文本中带上城市名以提高准确度。"
+    },
+    {
+      "id": "baidu-scholar",
+      "slug": "baidu-scholar",
+      "name": "百度学术",
+      "description": "选中文献标题、DOI 或关键词后在浏览器打开百度学术搜索，适合查找论文与引用信息。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "学术"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/baidu-scholar.json",
+      "detail": "在默认浏览器中打开百度学术搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文关键词与 DOI 均可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `百度学术`（内部引用为 `searcher-百度学术`）绑定到习惯的触发方式。\n- 支持百度学术的高级检索语法，如 `intitle(关键词)`、`author:(作者名)`。"
+    },
+    {
+      "id": "bing-search",
+      "slug": "bing-search",
+      "name": "必应",
+      "description": "选中关键词后在浏览器打开必应中文搜索页，适合日常网页检索。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "综合"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/bing-search.json",
+      "detail": "在默认浏览器中打开必应中文搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文关键词可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `必应`（内部引用为 `searcher-必应`）绑定到习惯的触发方式。\n- 当前使用 `cn.bing.com` 中文站；如需国际版，可将域名改为 `www.bing.com`。"
+    },
+    {
+      "id": "bing-translate",
+      "slug": "bing-translate",
+      "name": "必应翻译",
+      "description": "选中文本后在浏览器打开必应翻译并自动填入原文，由页面自动识别语言。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "翻译"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/bing-translate.json",
+      "detail": "在默认浏览器中打开必应翻译，并自动填入选中的原文。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，整句或段落均可划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `必应翻译`（内部引用为 `searcher-必应翻译`）绑定到习惯的触发方式。\n- 默认自动检测源语言、由页面决定目标语言；若需固定目标语言，可在 URL 后追加 `&to=zh-cn` 或 `&to=en`。"
+    },
+    {
+      "id": "douyin-search",
+      "slug": "douyin-search",
+      "name": "抖音搜索",
+      "description": "选中关键词后在浏览器打开抖音搜索结果页，适合快速查找短视频与话题内容。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "视频"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/douyin-search.json",
+      "detail": "在默认浏览器中打开抖音网页版搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文关键词可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `抖音搜索`（内部引用为 `searcher-抖音搜索`）绑定到习惯的触发方式。\n- 提示：抖音网页版查看完整搜索结果可能需要登录。"
+    },
+    {
+      "id": "douban-search",
+      "slug": "douban-search",
+      "name": "豆瓣搜索",
+      "description": "选中书影音名称或关键词后在浏览器打开豆瓣全站搜索，适合查找条目与评分评价。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "影视",
+        "读书"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/douban-search.json",
+      "detail": "在默认浏览器中打开豆瓣全站搜索结果页，涵盖图书、电影、音乐、小组等条目。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文关键词可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `豆瓣搜索`（内部引用为 `searcher-豆瓣搜索`）绑定到习惯的触发方式。\n- 若只需检索电影条目，可将 URL 改为 `https://search.douban.com/movie/subject_search?search_text={{selection}}`。"
+    },
+    {
+      "id": "google-scholar",
+      "slug": "google-scholar",
+      "name": "谷歌学术",
+      "description": "选中文献标题或研究关键词后在浏览器打开 Google 学术搜索，适合查找论文与引用信息。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "学术"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/google-scholar.json",
+      "detail": "在默认浏览器中打开 Google 学术（谷歌学术）搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中英文关键词均可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `谷歌学术`（内部引用为 `searcher-谷歌学术`）绑定到习惯的触发方式。\n- 提示：需要可正常访问 `scholar.google.com` 的网络环境；若使用学术镜像站，可自行将 URL 域名替换为对应镜像域名。"
+    },
+    {
       "id": "decrease-indent",
       "slug": "decrease-indent",
       "name": "减少行缩进",
@@ -132,6 +463,50 @@
       "itemCount": 1,
       "packageUrl": "packages/decrease-indent.json",
       "detail": "对选中的每一行减少一级缩进：有 Tab 去掉一个 Tab，否则去掉行首最多 4 个空格；空行与原有换行符（LF / CRLF）保持不变。\n\n- 语言：JavaScript（内置引擎运行，无外部依赖）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览再手动粘贴）\n- 导入后在规则中选择动作 `减少行缩进`（内部引用为 `script-减少行缩进`），常与「增加行缩进」配对绑定快捷键。"
+    },
+    {
+      "id": "cambridge-dictionary",
+      "slug": "cambridge-dictionary",
+      "name": "剑桥词典",
+      "description": "选中英文单词或短语后在浏览器打开剑桥词典词条，查看释义、发音与例句。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "词典",
+        "英语"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/cambridge-dictionary.json",
+      "detail": "在默认浏览器中打开剑桥词典，直接查询选中的英文单词或短语。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `剑桥词典`（内部引用为 `searcher-剑桥词典`）绑定到习惯的触发方式。\n- 默认检索英英词典，页面内提供英汉双解等词典切换及真人发音。"
+    },
+    {
+      "id": "jd-search",
+      "slug": "jd-search",
+      "name": "京东",
+      "description": "选中商品名称或关键词后在浏览器打开京东搜索结果页。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "购物"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/jd-search.json",
+      "detail": "在默认浏览器中打开京东商品搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文商品名可直接划选使用；`enc=utf-8` 指定查询编码。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `京东`（内部引用为 `searcher-京东`）绑定到习惯的触发方式。\n- 如需按分类或价格筛选，可在搜索结果页继续使用京东自带筛选器；完整结果与价格信息可能要求登录。"
     },
     {
       "id": "read-aloud",
@@ -159,6 +534,28 @@
       "detail": "使用 Windows 自带的 System.Speech 语音引擎朗读选中文本，离线可用、不访问网络，朗读音色取决于系统已安装的语音包。\n\n- 语言：PowerShell\n- 建议输出方式：**无输出**（朗读过程中脚本会一直运行到读完，不输出文本）\n- 注意：外部脚本默认超时为 **10 秒**，过长段落的朗读可能被超时中断，建议选中一两句话或一小段文字朗读。\n- 导入后在规则中选择动作 `朗读文本`（内部引用为 `script-朗读文本`）。"
     },
     {
+      "id": "metaso-ai-search",
+      "slug": "metaso-ai-search",
+      "name": "秘塔AI搜索",
+      "description": "选中问题或研究主题后在浏览器发起秘塔 AI 搜索，适合获取带来源的结构化答案。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "AI"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/metaso-ai-search.json",
+      "detail": "在默认浏览器中打开秘塔 AI 搜索，并以选中文本作为问题进行检索。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，整句提问也可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `秘塔AI搜索`（内部引用为 `searcher-秘塔AI搜索`）绑定到习惯的触发方式。\n- 提示：免登录即可搜索，登录后可保存历史记录与导出结果；AI 生成内容请核对来源。"
+    },
+    {
       "id": "explorer-search",
       "slug": "explorer-search",
       "name": "使用资源管理器搜索",
@@ -182,6 +579,182 @@
       "itemCount": 1,
       "packageUrl": "packages/explorer-search.json",
       "detail": "选中关键词后调用 Windows `search-ms:` 协议，在资源管理器中弹出本机搜索窗口，仅在本机执行、不访问网络。\n\n- 语言：PowerShell（使用系统自带 Windows PowerShell 即可）\n- 建议输出方式：**无输出**（脚本只弹出搜索窗口，不产生文本结果）\n- 导入后在规则中将动作绑定为 `script-使用资源管理器搜索`（或在规则的动作列表里选择「使用资源管理器搜索」）。"
+    },
+    {
+      "id": "taobao-search",
+      "slug": "taobao-search",
+      "name": "淘宝",
+      "description": "选中商品名称或关键词后在浏览器打开淘宝搜索结果页。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "购物"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/taobao-search.json",
+      "detail": "在默认浏览器中打开淘宝商品搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文关键词可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `淘宝`（内部引用为 `searcher-淘宝`）绑定到习惯的触发方式。\n- 提示：淘宝网页版查看完整搜索结果通常需要登录账号。"
+    },
+    {
+      "id": "tencent-video",
+      "slug": "tencent-video",
+      "name": "腾讯视频",
+      "description": "选中片名或关键词后在浏览器打开腾讯视频搜索页，适合快速查找影视剧与综艺。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "视频"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/tencent-video.json",
+      "detail": "在默认浏览器中打开腾讯视频搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文关键词可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `腾讯视频`（内部引用为 `searcher-腾讯视频`）绑定到习惯的触发方式。"
+    },
+    {
+      "id": "netease-cloud-music",
+      "slug": "netease-cloud-music",
+      "name": "网易云音乐",
+      "description": "选中歌名、歌手或歌单关键词后在浏览器打开网易云音乐搜索页。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "音乐"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/netease-cloud-music.json",
+      "detail": "在默认浏览器中打开网易云音乐网页版搜索结果页，可搜索歌曲、歌手、专辑与歌单。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `网易云音乐`（内部引用为 `searcher-网易云音乐`）绑定到习惯的触发方式。\n- 该链接使用网页版的 hash 路由；歌曲播放与收藏可能需要登录账号。"
+    },
+    {
+      "id": "weibo-search",
+      "slug": "weibo-search",
+      "name": "微博",
+      "description": "选中关键词后在浏览器打开微博搜索结果页，查看相关微博与话题。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "社交"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/weibo-search.json",
+      "detail": "在默认浏览器中打开微博搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文关键词可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `微博`（内部引用为 `searcher-微博`）绑定到习惯的触发方式。\n- 微博网页版搜索完整结果可能需要登录；如需搜索用户，可将 URL 改为 `https://s.weibo.com/user?q={{selection}}`，话题则可用 `https://s.weibo.com/top/summary?cate=realtimehot`。"
+    },
+    {
+      "id": "wikipedia-search",
+      "slug": "wikipedia-search",
+      "name": "维基百科",
+      "description": "选中词条名或关键词后在浏览器打开中文维基百科搜索页。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "知识"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/wikipedia-search.json",
+      "detail": "在默认浏览器中打开中文维基百科搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文关键词可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `维基百科`（内部引用为 `searcher-维基百科`）绑定到习惯的触发方式。\n- 如需英文维基百科，可将域名 `zh.wikipedia.org` 改为 `en.wikipedia.org`。"
+    },
+    {
+      "id": "xiaohongshu-search",
+      "slug": "xiaohongshu-search",
+      "name": "小红书搜索",
+      "description": "选中关键词后在浏览器打开小红书搜索结果页，适合快速查找笔记、攻略与种草内容。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "种草"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/xiaohongshu-search.json",
+      "detail": "在默认浏览器中打开小红书网页版搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文关键词可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `小红书搜索`（内部引用为 `searcher-小红书搜索`）绑定到习惯的触发方式。\n- 提示：小红书网页版在未登录状态下可能无法展示搜索结果，如页面为空请先登录小红书网页版。"
+    },
+    {
+      "id": "youku-search",
+      "slug": "youku-search",
+      "name": "优酷搜索",
+      "description": "选中片名或关键词后在浏览器打开优酷视频搜索页，适合快速查找影视剧与综艺。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "视频"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/youku-search.json",
+      "detail": "在默认浏览器中打开优酷视频搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码后拼入搜索路径。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `优酷搜索`（内部引用为 `searcher-优酷搜索`）绑定到习惯的触发方式。"
+    },
+    {
+      "id": "youdao-dictionary",
+      "slug": "youdao-dictionary",
+      "name": "有道词典",
+      "description": "选中英文单词或短语后在浏览器打开有道词典查词结果页。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "词典",
+        "英语"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/youdao-dictionary.json",
+      "detail": "在默认浏览器中打开有道词典查词结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码。\n- 当前 `lang=en` 适合查询英文单词或短语；如需查中文词条，可将参数改为 `lang=zh`。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `有道词典`（内部引用为 `searcher-有道词典`）绑定到习惯的触发方式。"
     },
     {
       "id": "increase-indent",
@@ -209,6 +782,269 @@
       "detail": "对选中的每个非空行行首添加 4 个空格缩进，空行与原有换行符（LF / CRLF）保持不变。\n\n- 语言：JavaScript（内置引擎运行，无外部依赖）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览再手动粘贴）\n- 导入后在规则中选择动作 `增加行缩进`（内部引用为 `script-增加行缩进`），常与「减少行缩进」配对绑定快捷键。"
     },
     {
+      "id": "zhihu-search",
+      "slug": "zhihu-search",
+      "name": "知乎",
+      "description": "选中问题或关键词后在浏览器打开知乎内容搜索，适合查找问答、文章与专栏。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "问答"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/zhihu-search.json",
+      "detail": "在默认浏览器中打开知乎内容搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文关键词可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `知乎`（内部引用为 `searcher-知乎`）绑定到习惯的触发方式。\n- 当前 `type=content` 检索问答与文章；若需搜索用户，可将参数改为 `type=people`。"
+    },
+    {
+      "id": "amazon-search",
+      "slug": "amazon-search",
+      "name": "Amazon",
+      "description": "选中商品名称或关键词后在浏览器打开 Amazon 商品搜索页。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "购物"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/amazon-search.json",
+      "detail": "在默认浏览器中打开 Amazon（美国站）商品搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中英文关键词均可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `Amazon`（内部引用为 `searcher-Amazon`）绑定到习惯的触发方式。\n- 若常逛其他地区站点，可将域名改为 `www.amazon.co.jp`、`www.amazon.co.uk` 等。"
+    },
+    {
+      "id": "doi-resolve",
+      "slug": "doi-resolve",
+      "name": "DOI 解析",
+      "description": "选中 DOI 标识符后在浏览器跳转到对应论文或资源的官方页面。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "学术",
+        "解析"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/doi-resolve.json",
+      "detail": "在默认浏览器中通过 `doi.org` 解析选中的 DOI，跳转到对应论文或资源的官方页面。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码；实测 `10.1000/182` 中的斜杠被编码为 `%2F` 后仍可正常解析。\n- 只需选中 DOI 标识符本身（如 `10.1000/182`），不要包含 `https://doi.org/` 前缀。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `DOI 解析`（内部引用为 `searcher-DOI 解析`）绑定到习惯的触发方式。"
+    },
+    {
+      "id": "duckduckgo-search",
+      "slug": "duckduckgo-search",
+      "name": "DuckDuckGo",
+      "description": "选中关键词后在浏览器打开 DuckDuckGo 搜索页，注重隐私的网页检索。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "综合"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/duckduckgo-search.json",
+      "detail": "在默认浏览器中打开 DuckDuckGo 搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中英文关键词均可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `DuckDuckGo`（内部引用为 `searcher-DuckDuckGo`）绑定到习惯的触发方式。"
+    },
+    {
+      "id": "google-search",
+      "slug": "google-search",
+      "name": "Google",
+      "description": "选中关键词后在浏览器打开 Google 搜索结果页，适合英文与全球网页检索。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "综合"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/google-search.json",
+      "detail": "在默认浏览器中打开 Google 搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中英文关键词均可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `Google`（内部引用为 `searcher-Google`）绑定到习惯的触发方式。\n- 需要可访问 `www.google.com` 的网络环境；若无法访问，可改用同批的「必应」或「DuckDuckGo」动作。\n- 常用变体：追加 `&tbm=isch` 搜图片、`&tbm=nws` 搜新闻、追加 `&hl=en` 指定英文界面。"
+    },
+    {
+      "id": "google-translate",
+      "slug": "google-translate",
+      "name": "Google 翻译",
+      "description": "选中文本后在浏览器打开 Google 翻译并自动填入原文，默认译为简体中文。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "翻译"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/google-translate.json",
+      "detail": "在默认浏览器中打开 Google 翻译并自动翻译选中的文本，默认译为简体中文。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，整句或段落均可划选使用。\n- `sl=auto` 表示自动识别源语言，`tl=zh-CN` 表示目标为简体中文；如需译为英文可将 `tl=zh-CN` 改为 `tl=en`。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `Google 翻译`（内部引用为 `searcher-Google 翻译`）绑定到习惯的触发方式。\n- 提示：需要可正常访问 `translate.google.com` 的网络环境。"
+    },
+    {
+      "id": "instagram-search",
+      "slug": "instagram-search",
+      "name": "Instagram",
+      "description": "选中关键词后在浏览器打开 Instagram 关键词搜索页。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "社区"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/instagram-search.json",
+      "detail": "在默认浏览器中打开 Instagram 关键词搜索页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中英文关键词均可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `Instagram`（内部引用为 `searcher-Instagram`）绑定到习惯的触发方式。\n- 若只想搜话题标签，可将 URL 改为 `https://www.instagram.com/explore/tags/{{selection}}`（标签名不带 `#`）；查看完整结果通常需要登录。"
+    },
+    {
+      "id": "qq-music",
+      "slug": "qq-music",
+      "name": "QQ音乐",
+      "description": "选中歌名或歌手关键词后在浏览器打开 QQ 音乐搜索页。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "音乐"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/qq-music.json",
+      "detail": "在默认浏览器中打开 QQ 音乐网页版搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文关键词可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `QQ音乐`（内部引用为 `searcher-QQ音乐`）绑定到习惯的触发方式。"
+    },
+    {
+      "id": "reddit-search",
+      "slug": "reddit-search",
+      "name": "Reddit",
+      "description": "选中关键词后在浏览器打开 Reddit 搜索页，适合查找社区讨论。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "社区"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/reddit-search.json",
+      "detail": "在默认浏览器中打开 Reddit 搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中英文关键词均可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `Reddit`（内部引用为 `searcher-Reddit`）绑定到习惯的触发方式。"
+    },
+    {
+      "id": "reverso-context",
+      "slug": "reverso-context",
+      "name": "Reverso Context",
+      "description": "选中英文单词或短语后在浏览器打开 Reverso Context，查看真实语境例句与中文翻译。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "词典",
+        "翻译"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/reverso-context.json",
+      "detail": "在默认浏览器中打开 Reverso Context 的英译中语境查询页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码；支持单词及短语（如 `perfect storm`）。\n- 默认语言对为 `english-chinese`，从真实语料中给出译法、词性分类与双语例句。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `Reverso Context`（内部引用为 `searcher-Reverso Context`）绑定到习惯的触发方式。\n- 语言对切换：把路径中的 `english-chinese` 改为 `chinese-english` 可查中文表达的英译，或改为 `english-french`、`english-spanish` 等（站点支持 100+ 语言组合）。\n- 部分复杂短语可能触发站点的人机验证，属 Reverso 的反爬机制，与动作配置无关。"
+    },
+    {
+      "id": "spotify-search",
+      "slug": "spotify-search",
+      "name": "Spotify",
+      "description": "选中歌曲、歌手或专辑名后在浏览器打开 Spotify 网页版搜索页。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "音乐"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/spotify-search.json",
+      "detail": "在默认浏览器中打开 Spotify 网页版搜索结果页，可检索歌曲、艺人、专辑与歌单。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码后拼入搜索路径。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `Spotify`（内部引用为 `searcher-Spotify`）绑定到习惯的触发方式。\n- 提示：需可正常访问 `open.spotify.com` 的网络环境；完整播放与收藏可能需要登录账号。"
+    },
+    {
+      "id": "twitch-search",
+      "slug": "twitch-search",
+      "name": "Twitch",
+      "description": "选中主播名或游戏名后在浏览器打开 Twitch 搜索页。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "视频"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/twitch-search.json",
+      "detail": "在默认浏览器中打开 Twitch 搜索页，可查找主播、频道与游戏分类。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中英文关键词均可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `Twitch`（内部引用为 `searcher-Twitch`）绑定到习惯的触发方式。"
+    },
+    {
       "id": "url-codec",
       "slug": "url-codec",
       "name": "URL 编码 / 解码",
@@ -232,6 +1068,72 @@
       "itemCount": 1,
       "packageUrl": "packages/url-codec.json",
       "detail": "仅处理选中文本，不访问网络。\r\n\r\n- 语言：JavaScript（无需额外运行时）\r\n- 建议输出方式：直接替换 或 复制"
+    },
+    {
+      "id": "x-search",
+      "slug": "x-search",
+      "name": "X 搜索",
+      "description": "选中关键词后在浏览器打开 X（原 Twitter）搜索页。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "社区"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/x-search.json",
+      "detail": "在默认浏览器中打开 X（原 Twitter）搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中英文关键词均可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `X 搜索`（内部引用为 `searcher-X 搜索`）绑定到习惯的触发方式。\n- 提示：X 查看完整搜索结果通常需要登录；如需使用旧域名，可将 `x.com` 改为 `twitter.com`。"
+    },
+    {
+      "id": "yandex-search",
+      "slug": "yandex-search",
+      "name": "Yandex",
+      "description": "选中关键词后在浏览器打开 Yandex 搜索页，适合检索俄文等外文资料。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "综合"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/yandex-search.json",
+      "detail": "在默认浏览器中打开 Yandex 搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中英文及俄文关键词均可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `Yandex`（内部引用为 `searcher-Yandex`）绑定到习惯的触发方式。"
+    },
+    {
+      "id": "youtube-search",
+      "slug": "youtube-search",
+      "name": "YouTube",
+      "description": "选中关键词后在浏览器打开 YouTube 视频搜索结果页。",
+      "version": "1.0.0",
+      "author": "匿名",
+      "tags": [
+        "搜索",
+        "视频"
+      ],
+      "featured": false,
+      "updated": "2026-12-27",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/youtube-search.json",
+      "detail": "在默认浏览器中打开 YouTube 视频搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中英文关键词均可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `YouTube`（内部引用为 `searcher-YouTube`）绑定到习惯的触发方式。\n- 提示：需要可正常访问 `www.youtube.com` 的网络环境。"
     }
   ]
 }

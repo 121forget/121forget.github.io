@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "谷歌学术",
+      "url": "https://scholar.google.com/scholar?q={{selection}}"
+    }
+  ]
+}

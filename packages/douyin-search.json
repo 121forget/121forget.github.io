@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "抖音搜索",
+      "url": "https://www.douyin.com/search/{{selection}}"
+    }
+  ]
+}

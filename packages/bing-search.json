@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "必应",
+      "url": "https://cn.bing.com/search?q={{selection}}"
+    }
+  ]
+}

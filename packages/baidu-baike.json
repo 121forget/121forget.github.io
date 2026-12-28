@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "百度百科",
+      "url": "https://baike.baidu.com/search/word?word={{selection}}"
+    }
+  ]
+}

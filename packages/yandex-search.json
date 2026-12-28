@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "Yandex",
+      "url": "https://yandex.com/search/?text={{selection}}"
+    }
+  ]
+}

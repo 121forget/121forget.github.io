@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "Twitch",
+      "url": "https://www.twitch.tv/search?term={{selection}}"
+    }
+  ]
+}

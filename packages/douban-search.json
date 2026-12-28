@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "豆瓣搜索",
+      "url": "https://www.douban.com/search?q={{selection}}"
+    }
+  ]
+}

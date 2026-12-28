@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "Instagram",
+      "url": "https://www.instagram.com/explore/search/keyword/?q={{selection}}"
+    }
+  ]
+}

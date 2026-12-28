@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "百度地图",
+      "url": "https://map.baidu.com/search/{{selection}}"
+    }
+  ]
+}

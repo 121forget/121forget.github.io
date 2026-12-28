@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "DuckDuckGo",
+      "url": "https://duckduckgo.com/?q={{selection}}"
+    }
+  ]
+}

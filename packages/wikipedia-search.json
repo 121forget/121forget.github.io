@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "维基百科",
+      "url": "https://zh.wikipedia.org/w/index.php?search={{selection}}"
+    }
+  ]
+}

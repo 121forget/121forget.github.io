@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "小红书搜索",
+      "url": "https://www.xiaohongshu.com/search_result?keyword={{selection}}"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "必应翻译",
+      "url": "https://www.bing.com/translator?text={{selection}}"
+    }
+  ]
+}
