@@ -2,6 +2,7 @@
   "name": "Google 翻译",
   "description": "选中文本后在浏览器打开 Google 翻译并自动填入原文，默认译为简体中文。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "翻译"

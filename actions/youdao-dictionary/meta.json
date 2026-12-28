@@ -2,6 +2,7 @@
   "name": "有道词典",
   "description": "选中英文单词或短语后在浏览器打开有道词典查词结果页。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "词典",

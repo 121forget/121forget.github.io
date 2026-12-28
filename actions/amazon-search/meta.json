@@ -2,6 +2,7 @@
   "name": "Amazon",
   "description": "选中商品名称或关键词后在浏览器打开 Amazon 商品搜索页。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "搜索",

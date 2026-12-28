@@ -2,6 +2,7 @@
   "name": "秘塔AI搜索",
   "description": "选中问题或研究主题后在浏览器发起秘塔 AI 搜索，适合获取带来源的结构化答案。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "搜索",

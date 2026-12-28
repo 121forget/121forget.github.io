@@ -2,6 +2,7 @@
   "name": "豆瓣搜索",
   "description": "选中书影音名称或关键词后在浏览器打开豆瓣全站搜索，适合查找条目与评分评价。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "搜索",

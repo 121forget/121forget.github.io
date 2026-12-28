@@ -2,6 +2,7 @@
   "name": "京东",
   "description": "选中商品名称或关键词后在浏览器打开京东搜索结果页。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "搜索",

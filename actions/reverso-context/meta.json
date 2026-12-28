@@ -2,6 +2,7 @@
   "name": "Reverso Context",
   "description": "选中英文单词或短语后在浏览器打开 Reverso Context，查看真实语境例句与中文翻译。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "词典",

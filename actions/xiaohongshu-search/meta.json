@@ -2,6 +2,7 @@
   "name": "小红书搜索",
   "description": "选中关键词后在浏览器打开小红书搜索结果页，适合快速查找笔记、攻略与种草内容。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "搜索",

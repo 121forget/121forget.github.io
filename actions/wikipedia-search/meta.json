@@ -2,6 +2,7 @@
   "name": "维基百科",
   "description": "选中词条名或关键词后在浏览器打开中文维基百科搜索页。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "搜索",

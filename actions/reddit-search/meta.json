@@ -2,6 +2,7 @@
   "name": "Reddit",
   "description": "选中关键词后在浏览器打开 Reddit 搜索页，适合查找社区讨论。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "搜索",

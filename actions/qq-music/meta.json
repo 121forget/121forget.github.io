@@ -2,6 +2,7 @@
   "name": "QQ音乐",
   "description": "选中歌名或歌手关键词后在浏览器打开 QQ 音乐搜索页。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "搜索",

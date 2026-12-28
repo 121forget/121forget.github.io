@@ -2,6 +2,7 @@
   "name": "红果短剧",
   "description": "选中剧名或关键词后在浏览器打开红果短剧官网搜索结果页。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "搜索",

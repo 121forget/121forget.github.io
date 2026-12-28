@@ -2,6 +2,7 @@
   "name": "百度地图",
   "description": "选中地点或地址后在浏览器打开百度地图地点搜索，适合快速查位置与周边信息。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "搜索",

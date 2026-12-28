@@ -2,6 +2,7 @@
   "name": "Instagram",
   "description": "选中关键词后在浏览器打开 Instagram 关键词搜索页。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "搜索",

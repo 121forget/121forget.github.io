@@ -2,6 +2,7 @@
   "name": "YouTube",
   "description": "选中关键词后在浏览器打开 YouTube 视频搜索结果页。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "搜索",

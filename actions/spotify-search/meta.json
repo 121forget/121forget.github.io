@@ -2,6 +2,7 @@
   "name": "Spotify",
   "description": "选中歌曲、歌手或专辑名后在浏览器打开 Spotify 网页版搜索页。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "搜索",

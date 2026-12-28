@@ -2,6 +2,7 @@
   "name": "知网",
   "description": "选中论文标题、关键词或作者后在浏览器打开中国知网（CNKI）主题检索结果页。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "搜索",

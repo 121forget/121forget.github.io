@@ -2,6 +2,7 @@
   "name": "剑桥词典",
   "description": "选中英文单词或短语后在浏览器打开剑桥词典词条，查看释义、发音与例句。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "词典",

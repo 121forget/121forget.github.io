@@ -2,6 +2,7 @@
   "name": "小宇宙",
   "description": "选中播客名、单集或关键词后，通过百度限定 xiaoyuzhoufm.com 域查找小宇宙播客内容。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "搜索",

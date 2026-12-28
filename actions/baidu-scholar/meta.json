@@ -2,6 +2,7 @@
   "name": "百度学术",
   "description": "选中文献标题、DOI 或关键词后在浏览器打开百度学术搜索，适合查找论文与引用信息。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "搜索",

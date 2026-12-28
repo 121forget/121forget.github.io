@@ -2,6 +2,7 @@
   "name": "百度百科",
   "description": "选中词条名后在浏览器打开百度百科搜索页，适合快速查询人物、地点与概念解释。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "搜索",

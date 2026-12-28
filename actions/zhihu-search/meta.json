@@ -2,6 +2,7 @@
   "name": "知乎",
   "description": "选中问题或关键词后在浏览器打开知乎内容搜索，适合查找问答、文章与专栏。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "搜索",

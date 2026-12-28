@@ -2,6 +2,7 @@
   "name": "腾讯视频",
   "description": "选中片名或关键词后在浏览器打开腾讯视频搜索页，适合快速查找影视剧与综艺。",
   "version": "1.0.0",
+  "author": "RustyText",
   "category": "site",
   "tags": [
     "搜索",
