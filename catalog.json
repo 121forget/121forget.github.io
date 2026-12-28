@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T13:53:44.896Z",
+  "generatedAt": "2026-12-28T14:00:16.282Z",
   "total": 49,
   "categories": {
     "script": {
@@ -114,7 +114,7 @@
       "name": "红果短剧",
       "description": "选中剧名或关键词后在浏览器打开红果短剧官网搜索结果页。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "短剧"
@@ -136,7 +136,7 @@
       "name": "虎扑",
       "description": "选中关键词后在浏览器打开虎扑论坛搜索页，查找帖子与讨论。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "社区"
@@ -158,7 +158,7 @@
       "name": "喜马拉雅听",
       "description": "选中专辑、有声书或主播名称后在浏览器打开喜马拉雅搜索页。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "音频"
@@ -180,7 +180,7 @@
       "name": "小宇宙",
       "description": "选中播客名、单集或关键词后，通过百度限定 xiaoyuzhoufm.com 域查找小宇宙播客内容。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "播客"
@@ -202,7 +202,7 @@
       "name": "知网",
       "description": "选中论文标题、关键词或作者后在浏览器打开中国知网（CNKI）主题检索结果页。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "学术"
@@ -224,7 +224,7 @@
       "name": "爱奇艺搜索",
       "description": "选中片名或关键词后在浏览器打开爱奇艺搜索页，适合快速查找影视剧与综艺。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "视频"
@@ -246,7 +246,7 @@
       "name": "百度",
       "description": "选中关键词后在浏览器打开百度搜索结果页，适合中文网页检索。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "综合"
@@ -268,7 +268,7 @@
       "name": "百度百科",
       "description": "选中词条名后在浏览器打开百度百科搜索页，适合快速查询人物、地点与概念解释。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "知识"
@@ -290,7 +290,7 @@
       "name": "百度地图",
       "description": "选中地点或地址后在浏览器打开百度地图地点搜索，适合快速查位置与周边信息。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "地图",
@@ -313,7 +313,7 @@
       "name": "百度学术",
       "description": "选中文献标题、DOI 或关键词后在浏览器打开百度学术搜索，适合查找论文与引用信息。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "学术"
@@ -335,7 +335,7 @@
       "name": "必应",
       "description": "选中关键词后在浏览器打开必应中文搜索页，适合日常网页检索。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "综合"
@@ -357,7 +357,7 @@
       "name": "必应翻译",
       "description": "选中文本后在浏览器打开必应翻译并自动填入原文，由页面自动识别语言。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "翻译"
       ],
@@ -378,7 +378,7 @@
       "name": "抖音搜索",
       "description": "选中关键词后在浏览器打开抖音搜索结果页，适合快速查找短视频与话题内容。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "视频"
@@ -400,7 +400,7 @@
       "name": "豆瓣搜索",
       "description": "选中书影音名称或关键词后在浏览器打开豆瓣全站搜索，适合查找条目与评分评价。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "影视",
@@ -423,7 +423,7 @@
       "name": "谷歌学术",
       "description": "选中文献标题或研究关键词后在浏览器打开 Google 学术搜索，适合查找论文与引用信息。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "学术"
@@ -470,7 +470,7 @@
       "name": "剑桥词典",
       "description": "选中英文单词或短语后在浏览器打开剑桥词典词条，查看释义、发音与例句。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "词典",
         "英语"
@@ -492,7 +492,7 @@
       "name": "京东",
       "description": "选中商品名称或关键词后在浏览器打开京东搜索结果页。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "购物"
@@ -539,7 +539,7 @@
       "name": "秘塔AI搜索",
       "description": "选中问题或研究主题后在浏览器发起秘塔 AI 搜索，适合获取带来源的结构化答案。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "AI"
@@ -586,7 +586,7 @@
       "name": "淘宝",
       "description": "选中商品名称或关键词后在浏览器打开淘宝搜索结果页。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "购物"
@@ -608,7 +608,7 @@
       "name": "腾讯视频",
       "description": "选中片名或关键词后在浏览器打开腾讯视频搜索页，适合快速查找影视剧与综艺。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "视频"
@@ -630,7 +630,7 @@
       "name": "网易云音乐",
       "description": "选中歌名、歌手或歌单关键词后在浏览器打开网易云音乐搜索页。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "音乐"
@@ -652,7 +652,7 @@
       "name": "微博",
       "description": "选中关键词后在浏览器打开微博搜索结果页，查看相关微博与话题。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "社交"
@@ -674,7 +674,7 @@
       "name": "维基百科",
       "description": "选中词条名或关键词后在浏览器打开中文维基百科搜索页。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "知识"
@@ -696,7 +696,7 @@
       "name": "小红书搜索",
       "description": "选中关键词后在浏览器打开小红书搜索结果页，适合快速查找笔记、攻略与种草内容。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "种草"
@@ -718,7 +718,7 @@
       "name": "优酷搜索",
       "description": "选中片名或关键词后在浏览器打开优酷视频搜索页，适合快速查找影视剧与综艺。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "视频"
@@ -740,7 +740,7 @@
       "name": "有道词典",
       "description": "选中英文单词或短语后在浏览器打开有道词典查词结果页。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "词典",
         "英语"
@@ -787,7 +787,7 @@
       "name": "知乎",
       "description": "选中问题或关键词后在浏览器打开知乎内容搜索，适合查找问答、文章与专栏。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "问答"
@@ -809,7 +809,7 @@
       "name": "Amazon",
       "description": "选中商品名称或关键词后在浏览器打开 Amazon 商品搜索页。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "购物"
@@ -831,7 +831,7 @@
       "name": "DOI 解析",
       "description": "选中 DOI 标识符后在浏览器跳转到对应论文或资源的官方页面。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "学术",
         "解析"
@@ -853,7 +853,7 @@
       "name": "DuckDuckGo",
       "description": "选中关键词后在浏览器打开 DuckDuckGo 搜索页，注重隐私的网页检索。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "综合"
@@ -875,7 +875,7 @@
       "name": "Google",
       "description": "选中关键词后在浏览器打开 Google 搜索结果页，适合英文与全球网页检索。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "综合"
@@ -897,7 +897,7 @@
       "name": "Google 翻译",
       "description": "选中文本后在浏览器打开 Google 翻译并自动填入原文，默认译为简体中文。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "翻译"
       ],
@@ -918,7 +918,7 @@
       "name": "Instagram",
       "description": "选中关键词后在浏览器打开 Instagram 关键词搜索页。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "社区"
@@ -940,7 +940,7 @@
       "name": "QQ音乐",
       "description": "选中歌名或歌手关键词后在浏览器打开 QQ 音乐搜索页。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "音乐"
@@ -962,7 +962,7 @@
       "name": "Reddit",
       "description": "选中关键词后在浏览器打开 Reddit 搜索页，适合查找社区讨论。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "社区"
@@ -984,7 +984,7 @@
       "name": "Reverso Context",
       "description": "选中英文单词或短语后在浏览器打开 Reverso Context，查看真实语境例句与中文翻译。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "词典",
         "翻译"
@@ -1006,7 +1006,7 @@
       "name": "Spotify",
       "description": "选中歌曲、歌手或专辑名后在浏览器打开 Spotify 网页版搜索页。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "音乐"
@@ -1028,7 +1028,7 @@
       "name": "Twitch",
       "description": "选中主播名或游戏名后在浏览器打开 Twitch 搜索页。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "视频"
@@ -1075,7 +1075,7 @@
       "name": "X 搜索",
       "description": "选中关键词后在浏览器打开 X（原 Twitter）搜索页。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "社区"
@@ -1097,7 +1097,7 @@
       "name": "Yandex",
       "description": "选中关键词后在浏览器打开 Yandex 搜索页，适合检索俄文等外文资料。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "综合"
@@ -1119,7 +1119,7 @@
       "name": "YouTube",
       "description": "选中关键词后在浏览器打开 YouTube 视频搜索结果页。",
       "version": "1.0.0",
-      "author": "匿名",
+      "author": "RustyText",
       "tags": [
         "搜索",
         "视频"
