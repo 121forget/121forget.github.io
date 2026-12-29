@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "JSON 字符串反转义",
+      "lang": "javascript",
+      "script": "function process(data) {\n  const text = JSON.parse(data.selection);\n  if (typeof text !== 'string') {\n    throw new TypeError('JSON value must be a string');\n  }\n  return text;\n}\n",
+      "icon": "BracketsCurly"
+    }
+  ]
+}

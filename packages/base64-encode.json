@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "Base64 编码",
+      "lang": "javascript",
+      "script": "function process(data) {\n  const bytes = new TextEncoder().encode(data.selection);\n  return btoa(String.fromCharCode(...bytes));\n}\n",
+      "icon": "Binary"
+    }
+  ]
+}

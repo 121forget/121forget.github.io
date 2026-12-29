@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "提取邮箱",
+      "lang": "javascript",
+      "script": "function process(data) {\n  const text = data && typeof data.selection === 'string' ? data.selection : '';\n  const matches = text.match(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}/g) || [];\n  const unique = [...new Set(matches)];\n  return unique.length ? unique.join('\\n') : text;\n}\n",
+      "icon": "Envelope"
+    }
+  ]
+}

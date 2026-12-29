@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "Base64 解码",
+      "lang": "javascript",
+      "script": "function process(data) {\n  const bytes = Uint8Array.from(atob(data.selection), (c) => c.charCodeAt(0));\n  return new TextDecoder().decode(bytes);\n}\n",
+      "icon": "Binary"
+    }
+  ]
+}

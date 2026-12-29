@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "中文数字转阿拉伯数字",
+      "lang": "javascript",
+      "script": "function process(data) {\n  const text = data && typeof data.selection === 'string' ? data.selection : '';\n  const digitMap = {\n    '零': 0, '〇': 0, '一': 1, '二': 2, '两': 2, '三': 3, '四': 4,\n    '五': 5, '六': 6, '七': 7, '八': 8, '九': 9\n  };\n  const unitMap = { '十': 10, '百': 100, '千': 1000, '万': 10000, '亿': 100000000 };\n\n  function convert(token) {\n    const hasUnit = Object.keys(unitMap).some(u => token.includes(u));\n    if (!hasUnit) {\n      return Array.from(token, ch => String(digitMap[ch])).join('');\n    }\n    let total = 0;\n    let section = 0;\n    let number = 0;\n    let hasDigit = false;\n    for (const ch of token) {\n      if (ch in digitMap) {\n        number = digitMap[ch];\n        hasDigit = true;\n      } else if (ch in unitMap) {\n        const unit = unitMap[ch];\n        if (unit >= 10000) {\n          section = (section + number) * unit;\n          total += section;\n          section = 0;\n        } else {\n          section += (number === 0 && !hasDigit ? 1 : number) * unit;\n        }\n        number = 0;\n        hasDigit = false;\n      } else {\n        return token;\n      }\n    }\n    return String(total + section + number);\n  }\n\n  return text.replace(/[零〇一二两三四五六七八九十百千万亿]+/g, convert);\n}\n",
+      "icon": "Hash"
+    }
+  ]
+}

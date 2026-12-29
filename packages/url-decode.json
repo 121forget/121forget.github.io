@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "URL 解码",
+      "lang": "javascript",
+      "script": "function process(data) {\n  return decodeURI(data.selection);\n}\n",
+      "icon": "Link"
+    }
+  ]
+}

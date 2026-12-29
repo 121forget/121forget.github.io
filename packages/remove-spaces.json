@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "去除空格",
+      "lang": "javascript",
+      "script": "function process(data) {\n  return data.selection.replace(/\\s/g, '');\n}\n",
+      "icon": "TextColumns"
+    }
+  ]
+}

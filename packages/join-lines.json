@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "合并行",
+      "lang": "javascript",
+      "script": "function process(data) {\n  return data.selection.replace(/[\\r\\n]+/g, ' ');\n}\n",
+      "icon": "ArrowsInSimple"
+    }
+  ]
+}

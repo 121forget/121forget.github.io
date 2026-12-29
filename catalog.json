@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T14:13:08.496Z",
-  "total": 50,
+  "generatedAt": "2026-12-29T01:44:37.155Z",
+  "total": 121,
   "categories": {
     "script": {
       "label": "脚本",
@@ -84,7 +84,7 @@
       ],
       "itemCount": 1,
       "packageUrl": "packages/trim-empty-lines.json",
-      "detail": "仅处理选中文本，不访问网络。\r\n\r\n- 语言：JavaScript\r\n- 建议输出方式：直接替换 或 弹窗 + 复制\r\n- 导入后在快捷方式的规则里选择动作 `清理空行与空白`（内部引用为 `script-清理空行与空白`）。"
+      "detail": "逐行去除首尾空白并删除空行，仅处理选中文本，不访问网络。\r\n\r\n- 语言：JavaScript（无需额外运行时）\r\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\r\n- 导入后在快捷方式的规则里选择动作 `清理空行与空白`（内部引用为 `script-清理空行与空白`）。"
     },
     {
       "id": "github-code-search",
@@ -109,6 +109,229 @@
       "detail": "在浏览器中打开 GitHub 代码搜索。\r\n\r\n- 占位符：`{{selection}}` 会被替换为选中文本\r\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段。"
     },
     {
+      "id": "arke-search",
+      "slug": "arke-search",
+      "name": "使用 Arke 搜索",
+      "description": "调用 Arke 文件管理器的本机搜索，在新窗口中搜索选中关键词，不干扰当前窗口。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "搜索",
+        "系统",
+        "PowerShell",
+        "Arke"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "powershell"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/arke-search.json",
+      "detail": "调用 [Arke](https://github.com/Koimsurai/Arke) 文件管理器官方支持的 `--search` 参数，在新窗口中对整台电脑搜索选中的关键词（等同于在 Arke 中按 `Ctrl+K` 后输入并搜索）。仅在本机执行、不访问网络。\n\n- 语言：PowerShell（使用系统自带 Windows PowerShell 即可）\n- 建议输出方式：**复制**（默认即可；脚本输出关键词，客户端将其写入剪贴板作为附带便利。若不希望改变剪贴板内容，可在规则输出设置中选择「无输出」）\n- 行为特点：\n  - 直接使用 Arke 官方 CLI，**不模拟键盘、不依赖剪贴板粘贴、不抢焦点**，因此不会触发按键模拟类的安全软件告警。\n  - 在**新窗口**中打开搜索结果，不影响你当前 Arke 窗口的标签页和浏览位置。\n  - 自动查找 Arke 可执行文件：优先从正在运行的 Arke 进程获取路径（兼容便携版路径带版本号的情况），其次查找常见安装目录（`%LOCALAPPDATA%\\Programs\\Arke`、`Program Files`、Scoop）。若你的 Arke 放在其他位置且未运行，可在动作编辑器的脚本顶部把 `$customPath` 设为 `arke.exe` 的完整路径。\n- 导入后在规则中将动作绑定为 `script-使用 Arke 搜索`（或在规则的动作列表里选择「使用 Arke 搜索」）。"
+    },
+    {
+      "id": "arabic-to-chinese-number",
+      "slug": "arabic-to-chinese-number",
+      "name": "阿拉伯数字转中文数字",
+      "description": "将文本中的非负整数转换为中文小写数字，支持万、亿分级与内部零的正确读法",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "中文排版",
+        "文本整理",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/arabic-to-chinese-number.json",
+      "detail": "将文本中的非负整数转换为中文小写数字，支持万、亿分级与内部零的正确读法。\n\n- 语言：JavaScript（无需额外运行时）\n- 建议输出方式：**直接替换**\n- 示例：`12` → `十二`；`105` → `一百零五`；`10001` → `一万零一`。\n- 4 位年份（1000–2099）紧跟「年」时按逐位读法：`2026年` → `二〇二六年`；其余数字按常规位值读法。\n- 仅支持整数（安全整数范围内，最高到亿级），不支持小数与负数。\n- 仅处理选中文本，不访问网络；导入后在规则中选择动作 `阿拉伯数字转中文数字`（内部引用为 `script-阿拉伯数字转中文数字`）。"
+    },
+    {
+      "id": "halfwidth-to-fullwidth",
+      "slug": "halfwidth-to-fullwidth",
+      "name": "半角转全角",
+      "description": "将半角英文字母、数字、标点与空格转换为全角形式，用于特定排版或投稿格式要求",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "中文排版",
+        "文本整理",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/halfwidth-to-fullwidth.json",
+      "detail": "将半角英文字母、数字、标点与空格转换为全角形式，用于特定排版或投稿格式要求。\n\n- 语言：JavaScript（无需额外运行时）\n- 建议输出方式：**直接替换**\n- 范围：ASCII 0x21–0x7E 与空格；所有 ASCII 字符都会被转成全角，中文不受影响。\n- 仅处理选中文本，不访问网络；导入后在规则中选择动作 `半角转全角`（内部引用为 `script-半角转全角`）。"
+    },
+    {
+      "id": "split-lines",
+      "slug": "split-lines",
+      "name": "拆分行",
+      "description": "将选中文本中的空白字符替换为换行符",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "空白",
+        "多行",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/split-lines.json",
+      "detail": "将选中文本中的空白字符替换为换行符。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `拆分行`（内部引用为 `script-拆分行`）。"
+    },
+    {
+      "id": "bold",
+      "slug": "bold",
+      "name": "粗体",
+      "description": "Markdown 粗体",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "Markdown",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/bold.json",
+      "detail": "Markdown 粗体。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `粗体`（内部引用为 `script-粗体`）。"
+    },
+    {
+      "id": "swap-case",
+      "slug": "swap-case",
+      "name": "大小写互换",
+      "description": "互换大写与小写字母，不改变无大小写字符",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "大小写",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/swap-case.json",
+      "detail": "互换大写与小写字母，不改变无大小写字符。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `大小写互换`（内部引用为 `script-大小写互换`）。"
+    },
+    {
+      "id": "uppercase",
+      "slug": "uppercase",
+      "name": "大写",
+      "description": "将选中文本转换为大写",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "大小写",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/uppercase.json",
+      "detail": "将选中文本转换为大写。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `大写`（内部引用为 `script-大写`）。"
+    },
+    {
+      "id": "code",
+      "slug": "code",
+      "name": "代码",
+      "description": "将单行包裹为行内代码，将多行包裹为围栏代码块",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "Markdown",
+        "多行",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/code.json",
+      "detail": "将单行包裹为行内代码，将多行包裹为围栏代码块。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `代码`（内部引用为 `script-代码`）。"
+    },
+    {
+      "id": "reverse-lines",
+      "slug": "reverse-lines",
+      "name": "反转行序",
+      "description": "反转各行顺序，不反转行内字符",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "行顺序",
+        "多行",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/reverse-lines.json",
+      "detail": "反转各行顺序，不反转行内字符。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `反转行序`（内部引用为 `script-反转行序`）。"
+    },
+    {
       "id": "amap-search",
       "slug": "amap-search",
       "name": "高德地图",
@@ -129,6 +352,107 @@
       "itemCount": 1,
       "packageUrl": "packages/amap-search.json",
       "detail": "在默认浏览器中打开高德地图 PC 网页版地点搜索结果。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文地点名可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `高德地图`（内部引用为 `searcher-高德地图`）绑定到习惯的触发方式。\n- 提示：搜索同名较多的地点时，建议在选中文本中带上城市名；若需固定城市，可将 URL 改为 `https://ditu.amap.com/search?query={{selection}}&city=610000`（示例为西安的行政区划代码）。\n- 依据：高德官方 URI 入口 `https://uri.amap.com/search?keyword=...` 会跳转至本动作使用的 `ditu.amap.com/search?query=...`。"
+    },
+    {
+      "id": "format-json",
+      "slug": "format-json",
+      "name": "格式化 JSON",
+      "description": "校验 JSON 并使用两个空格缩进进行格式化",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "JSON",
+        "格式化",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/format-json.json",
+      "detail": "校验 JSON 并使用两个空格缩进进行格式化。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**弹窗** 或 **弹窗 + 复制**（便于查看解析结果）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `格式化 JSON`（内部引用为 `script-格式化 JSON`）。"
+    },
+    {
+      "id": "format-xml",
+      "slug": "format-xml",
+      "name": "格式化 XML",
+      "description": "校验并格式化 XML，同时保持混合文本内容不变",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "开发",
+        "格式化",
+        "Python"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "python"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/format-xml.json",
+      "detail": "校验并格式化 XML，同时保持混合文本内容不变。\n\n- 语言：Python（需本机安装 Python 3）\n- 建议输出方式：**弹窗** 或 **弹窗 + 复制**（便于查看解析结果）\n- 导入后在规则中选择动作 `格式化 XML`（内部引用为 `script-格式化 XML`）。"
+    },
+    {
+      "id": "normalize-whitespace",
+      "slug": "normalize-whitespace",
+      "name": "规范化空白",
+      "description": "去除每行首尾的空格和制表符，并将行内连续空格和制表符合并为一个空格",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "空白",
+        "规范化",
+        "多行",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/normalize-whitespace.json",
+      "detail": "去除每行首尾的空格和制表符，并将行内连续空格和制表符合并为一个空格。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `规范化空白`（内部引用为 `script-规范化空白`）。"
+    },
+    {
+      "id": "join-lines",
+      "slug": "join-lines",
+      "name": "合并行",
+      "description": "将选中文本中的换行符替换为空格",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "空白",
+        "多行",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/join-lines.json",
+      "detail": "将选中文本中的换行符替换为空格。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `合并行`（内部引用为 `script-合并行`）。"
     },
     {
       "id": "hongguoduanju-search",
@@ -175,6 +499,523 @@
       "detail": "在默认浏览器中打开虎扑论坛（bbs.hupu.com）搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文关键词可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `虎扑`（内部引用为 `searcher-虎扑`）绑定到习惯的触发方式。\n- 该入口主要检索论坛帖子；可在结果页按分区、时间或排序进一步筛选，追加 `&sortby=general` 为综合排序。"
     },
     {
+      "id": "sort-lines-descending",
+      "slug": "sort-lines-descending",
+      "name": "降序排序行",
+      "description": "按降序排列行（自然顺序，忽略大小写）",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "行顺序",
+        "多行",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/sort-lines-descending.json",
+      "detail": "按降序排列行（自然顺序，忽略大小写）。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `降序排序行`（内部引用为 `script-降序排序行`）。"
+    },
+    {
+      "id": "decode-jwt",
+      "slug": "decode-jwt",
+      "name": "解析 JWT",
+      "description": "解码 JWT 头部和载荷，但不验证签名",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "开发",
+        "编解码",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/decode-jwt.json",
+      "detail": "解码 JWT 头部和载荷，但不验证签名。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**弹窗** 或 **弹窗 + 复制**（便于查看解析结果）\n- 注意：不验证签名\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `解析 JWT`（内部引用为 `script-解析 JWT`）。"
+    },
+    {
+      "id": "sentence-case",
+      "slug": "sentence-case",
+      "name": "句首大写",
+      "description": "将每个句子的首个有大小写字母改为大写，其余文本保持不变",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "大小写",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/sentence-case.json",
+      "detail": "将每个句子的首个有大小写字母改为大写，其余文本保持不变。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `句首大写`（内部引用为 `script-句首大写`）。"
+    },
+    {
+      "id": "link",
+      "slug": "link",
+      "name": "链接",
+      "description": "使用选中文本和剪贴板 URL 创建 Markdown 链接",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "Markdown",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/link.json",
+      "detail": "使用选中文本和剪贴板 URL 创建 Markdown 链接。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换** 或 **复制**（需先复制一个 HTTP(S) 链接到剪贴板）\n- 注意：使用剪贴板 URL\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `链接`（内部引用为 `script-链接`）。"
+    },
+    {
+      "id": "remove-invisible-chars",
+      "slug": "remove-invisible-chars",
+      "name": "清理不可见字符",
+      "description": "清除零宽空格、BOM、软连字符、双向控制符等不可见 Unicode 字符，保留常规空格、制表符与换行",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "中文排版",
+        "文本整理",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/remove-invisible-chars.json",
+      "detail": "清除零宽空格、BOM、软连字符、双向控制符等不可见 Unicode 字符，保留常规空格、制表符与换行。\n\n- 语言：JavaScript（无需额外运行时）\n- 建议输出方式：**直接替换**\n- 常用于清理从网页、PDF 或聊天软件复制出来的隐藏字符。\n- 仅处理选中文本，不访问网络；导入后在规则中选择动作 `清理不可见字符`（内部引用为 `script-清理不可见字符`）。"
+    },
+    {
+      "id": "remove-spaces",
+      "slug": "remove-spaces",
+      "name": "去除空格",
+      "description": "去除选中文本中的所有空白字符（空格、制表符、换行符）",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "空白",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/remove-spaces.json",
+      "detail": "去除选中文本中的所有空白字符（空格、制表符、换行符）。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `去除空格`（内部引用为 `script-去除空格`）。"
+    },
+    {
+      "id": "remove-empty-lines",
+      "slug": "remove-empty-lines",
+      "name": "去除空行",
+      "description": "去除选中文本中的空行",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "空白",
+        "多行",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/remove-empty-lines.json",
+      "detail": "去除选中文本中的空行。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `去除空行`（内部引用为 `script-去除空行`）。"
+    },
+    {
+      "id": "remove-duplicate-lines",
+      "slug": "remove-duplicate-lines",
+      "name": "去除重复行",
+      "description": "去除选中文本中的重复行",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "多行",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/remove-duplicate-lines.json",
+      "detail": "去除选中文本中的重复行。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `去除重复行`（内部引用为 `script-去除重复行`）。"
+    },
+    {
+      "id": "fullwidth-to-halfwidth",
+      "slug": "fullwidth-to-halfwidth",
+      "name": "全角转半角",
+      "description": "将全角英文字母、数字与标点转换为半角，全角空格转为普通空格，汉字与中文句号/引号保持不变",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "中文排版",
+        "文本整理",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/fullwidth-to-halfwidth.json",
+      "detail": "将全角英文字母、数字与标点转换为半角，全角空格转为普通空格，汉字与中文句号/引号保持不变。\n\n- 语言：JavaScript（无需额外运行时）\n- 建议输出方式：**直接替换**\n- 范围：U+FF01–U+FF5E（全角 ASCII）及 U+3000（全角空格）。\n- 中文句号「。」、书名号「《》」等中文专有标点不在该范围内，保持原样。\n- 仅处理选中文本，不访问网络；导入后在规则中选择动作 `全角转半角`（内部引用为 `script-全角转半角`）。"
+    },
+    {
+      "id": "strikethrough",
+      "slug": "strikethrough",
+      "name": "删除线",
+      "description": "Markdown 删除线",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "Markdown",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/strikethrough.json",
+      "detail": "Markdown 删除线。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 注意：扩展语法\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `删除线`（内部引用为 `script-删除线`）。"
+    },
+    {
+      "id": "sort-lines-ascending",
+      "slug": "sort-lines-ascending",
+      "name": "升序排序行",
+      "description": "按升序排列行（自然顺序，忽略大小写）",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "行顺序",
+        "多行",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/sort-lines-ascending.json",
+      "detail": "按升序排列行（自然顺序，忽略大小写）。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `升序排序行`（内部引用为 `script-升序排序行`）。"
+    },
+    {
+      "id": "timestamp-converter",
+      "slug": "timestamp-converter",
+      "name": "时间戳转换",
+      "description": "在 Unix 秒、Unix 毫秒与 UTC 时间之间循环转换",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "开发",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/timestamp-converter.json",
+      "detail": "在 Unix 秒、Unix 毫秒与 UTC 时间之间循环转换。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**弹窗** 或 **弹窗 + 复制**（便于查看解析结果）\n- 转换链路：10 位 Unix 秒 → 13 位毫秒；13 位毫秒 → UTC ISO 字符串；ISO 8601 字符串 → 10 位 Unix 秒（三步循环）。\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `时间戳转换`（内部引用为 `script-时间戳转换`）。"
+    },
+    {
+      "id": "shuffle-lines",
+      "slug": "shuffle-lines",
+      "name": "随机打乱行",
+      "description": "使用无偏 Fisher–Yates 洗牌随机调整各行顺序",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "行顺序",
+        "多行",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/shuffle-lines.json",
+      "detail": "使用无偏 Fisher–Yates 洗牌随机调整各行顺序。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `随机打乱行`（内部引用为 `script-随机打乱行`）。"
+    },
+    {
+      "id": "extract-ipv4",
+      "slug": "extract-ipv4",
+      "name": "提取 IPv4 地址",
+      "description": "从选中文本中提取合法的 IPv4 地址，每行一条并去重",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "提取",
+        "开发",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/extract-ipv4.json",
+      "detail": "从选中文本中提取合法的 IPv4 地址，每行一条并去重。\n\n- 语言：JavaScript（无需额外运行时）\n- 建议输出方式：**弹窗 + 复制**（多条命中时不要选「直接替换」，以免覆盖原文）\n- 输出约定：按出现顺序、每行一条、自动去重；无命中时原样返回选中文本。\n- 会校验每段数值在 0–255 之间，且不从更长的数字串中截取片段。\n- 仅处理选中文本，不访问网络；导入后在规则中选择动作 `提取 IPv4 地址`（内部引用为 `script-提取 IPv4 地址`）。"
+    },
+    {
+      "id": "extract-phone-numbers",
+      "slug": "extract-phone-numbers",
+      "name": "提取手机号",
+      "description": "从选中文本中提取中国大陆 11 位手机号，每行一条并去重",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "提取",
+        "文本整理",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/extract-phone-numbers.json",
+      "detail": "从选中文本中提取中国大陆 11 位手机号，每行一条并去重。\n\n- 语言：JavaScript（无需额外运行时）\n- 建议输出方式：**弹窗 + 复制**（多条命中时不要选「直接替换」，以免覆盖原文）\n- 输出约定：按出现顺序、每行一条、自动去重；无命中时原样返回选中文本。\n- 仅匹配中国大陆 11 位手机号，长数字串中的片段不会误匹配。\n- 仅处理选中文本，不访问网络；导入后在规则中选择动作 `提取手机号`（内部引用为 `script-提取手机号`）。"
+    },
+    {
+      "id": "extract-urls",
+      "slug": "extract-urls",
+      "name": "提取网址",
+      "description": "从选中文本中提取全部 HTTP(S) 链接，每行一条并去重",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "提取",
+        "文本整理",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/extract-urls.json",
+      "detail": "从选中文本中提取全部 HTTP(S) 链接，每行一条并去重。\n\n- 语言：JavaScript（无需额外运行时）\n- 建议输出方式：**弹窗 + 复制**（多条命中时不要选「直接替换」，以免覆盖原文）\n- 输出约定：按出现顺序、每行一条、自动去重；无命中时原样返回选中文本。\n- 会去除链接末尾误粘的中文标点与常见结束标点。\n- 仅处理选中文本，不访问网络；导入后在规则中选择动作 `提取网址`（内部引用为 `script-提取网址`）。"
+    },
+    {
+      "id": "extract-emails",
+      "slug": "extract-emails",
+      "name": "提取邮箱",
+      "description": "从选中文本中提取全部邮箱地址，每行一条并去重",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "提取",
+        "文本整理",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/extract-emails.json",
+      "detail": "从选中文本中提取全部邮箱地址，每行一条并去重。\n\n- 语言：JavaScript（无需额外运行时）\n- 建议输出方式：**弹窗 + 复制**（多条命中时不要选「直接替换」，以免覆盖原文）\n- 输出约定：按出现顺序、每行一条、自动去重；无命中时原样返回选中文本。\n- 仅处理选中文本，不访问网络；导入后在规则中选择动作 `提取邮箱`（内部引用为 `script-提取邮箱`）。"
+    },
+    {
+      "id": "add-line-numbers",
+      "slug": "add-line-numbers",
+      "name": "添加行号",
+      "description": "为选中的每个非空行添加从 1 开始的序号（`1. ` 格式），空行保持为空且不占号",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "行顺序",
+        "文本整理",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/add-line-numbers.json",
+      "detail": "为选中的每个非空行添加从 1 开始的序号（`1. ` 格式），空行保持为空且不占号。\n\n- 语言：JavaScript（无需额外运行时）\n- 建议输出方式：**直接替换**\n- 原有换行符（LF / CRLF）保持不变。\n- 仅处理选中文本，不访问网络；导入后在规则中选择动作 `添加行号`（内部引用为 `script-添加行号`）。"
+    },
+    {
+      "id": "text-statistics",
+      "slug": "text-statistics",
+      "name": "文本统计",
+      "description": "统计字素、非空白字符、词语、行数与 UTF-8 字节数",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "统计",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/text-statistics.json",
+      "detail": "统计字素、非空白字符、词语、行数与 UTF-8 字节数。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**弹窗** 或 **弹窗 + 复制**（便于查看解析结果）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `文本统计`（内部引用为 `script-文本统计`）。"
+    },
+    {
+      "id": "file-sha256",
+      "slug": "file-sha256",
+      "name": "文件 SHA-256",
+      "description": "计算选中路径对应文件的 SHA-256 哈希值",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "Windows",
+        "PowerShell"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "powershell"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/file-sha256.json",
+      "detail": "计算选中路径对应文件的 SHA-256 哈希值。\n\n- 语言：PowerShell（需本机安装 PowerShell）\n- 建议输出方式：**弹窗** 或 **弹窗 + 复制**（便于查看解析结果）\n- 平台：仅限 Windows：通过 PowerShell `Get-FileHash` 计算文件 SHA-256，选中内容须为已存在的文件路径。\n- 导入后在规则中选择动作 `文件 SHA-256`（内部引用为 `script-文件 SHA-256`）。"
+    },
+    {
+      "id": "bullet-list",
+      "slug": "bullet-list",
+      "name": "无序列表",
+      "description": "将非空行转换为规范的 Markdown 无序列表",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "Markdown",
+        "多行",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/bullet-list.json",
+      "detail": "将非空行转换为规范的 Markdown 无序列表。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `无序列表`（内部引用为 `script-无序列表`）。"
+    },
+    {
       "id": "ximalaya-search",
       "slug": "ximalaya-search",
       "name": "喜马拉雅听",
@@ -195,6 +1036,30 @@
       "itemCount": 1,
       "packageUrl": "packages/ximalaya-search.json",
       "detail": "在默认浏览器中打开喜马拉雅（喜马拉雅听）搜索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文关键词可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `喜马拉雅听`（内部引用为 `searcher-喜马拉雅听`）绑定到习惯的触发方式。\n- 搜索结果涵盖专辑、声音与主播；部分内容与完整播放可能要求登录，站点偶尔触发人机校验。"
+    },
+    {
+      "id": "lowercase",
+      "slug": "lowercase",
+      "name": "小写",
+      "description": "将选中文本转换为小写",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "大小写",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/lowercase.json",
+      "detail": "将选中文本转换为小写。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `小写`（内部引用为 `script-小写`）。"
     },
     {
       "id": "xiaoyuzhou-search",
@@ -219,6 +1084,278 @@
       "detail": "在默认浏览器中检索小宇宙（xiaoyuzhoufm.com）的公开播客页面。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码；`site:xiaoyuzhoufm.com` 为固定站内限定条件，检索结果来自百度索引的小宇宙播客与单集页面。\n- 背景：小宇宙官网目前未开放公开网页版站内搜索（`www.xiaoyuzhoufm.com/search` 返回 404，`/web` 跳转至 App 下载页），因此采用搜索引擎站内限定方式实现等效查找。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `小宇宙`（内部引用为 `searcher-小宇宙`）绑定到习惯的触发方式。\n- 如需在小宇宙 App 内搜索与收听，请直接使用 App；若希望更换为其他搜索引擎的站内限定，可将域名与参数替换为 `https://www.google.com/search?q=site%3Axiaoyuzhoufm.com%20{{selection}}`。"
     },
     {
+      "id": "italic",
+      "slug": "italic",
+      "name": "斜体",
+      "description": "Markdown 斜体",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "Markdown",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/italic.json",
+      "detail": "Markdown 斜体。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `斜体`（内部引用为 `script-斜体`）。"
+    },
+    {
+      "id": "set-difference",
+      "slug": "set-difference",
+      "name": "行差集（与剪贴板）",
+      "description": "从选中文本中剔除同时出现在剪贴板中的行，每行一条并保留原文顺序",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "集合运算",
+        "文本整理",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/set-difference.json",
+      "detail": "从选中文本中剔除同时出现在剪贴板中的行，每行一条并保留原文顺序。\n\n- 语言：JavaScript（无需额外运行时）\n- 建议输出方式：**弹窗 + 复制**（先复制要剔除的列表，再划选当前列表执行）\n- 按行 trim 后比较，忽略空行并去重；剪贴板为空或结果为空时原样返回选中文本。\n- 仅处理选中文本，不访问网络；导入后在规则中选择动作 `行差集（与剪贴板）`（内部引用为 `script-行差集（与剪贴板）`）。"
+    },
+    {
+      "id": "set-intersection",
+      "slug": "set-intersection",
+      "name": "行交集（与剪贴板）",
+      "description": "求选中文本与剪贴板按行去重后的交集，每行一条并保留原文顺序",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "集合运算",
+        "文本整理",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/set-intersection.json",
+      "detail": "求选中文本与剪贴板按行去重后的交集，每行一条并保留原文顺序。\n\n- 语言：JavaScript（无需额外运行时）\n- 建议输出方式：**弹窗 + 复制**（先复制另一份列表，再划选当前列表执行）\n- 按行 trim 后比较，忽略空行；剪贴板为空或无交集时原样返回选中文本。\n- 仅处理选中文本，不访问网络；导入后在规则中选择动作 `行交集（与剪贴板）`（内部引用为 `script-行交集（与剪贴板）`）。"
+    },
+    {
+      "id": "trim-lines",
+      "slug": "trim-lines",
+      "name": "修剪行",
+      "description": "去除每行开头和结尾的空白字符",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "空白",
+        "多行",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/trim-lines.json",
+      "detail": "去除每行开头和结尾的空白字符。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `修剪行`（内部引用为 `script-修剪行`）。"
+    },
+    {
+      "id": "minify-json",
+      "slug": "minify-json",
+      "name": "压缩 JSON",
+      "description": "校验 JSON 并去除无意义空白",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "JSON",
+        "格式化",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/minify-json.json",
+      "detail": "校验 JSON 并去除无意义空白。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `压缩 JSON`（内部引用为 `script-压缩 JSON`）。"
+    },
+    {
+      "id": "color-converter",
+      "slug": "color-converter",
+      "name": "颜色格式转换",
+      "description": "在 HEX、RGB(A) 与 HSL(A) 之间循环转换",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "开发",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/color-converter.json",
+      "detail": "在 HEX、RGB(A) 与 HSL(A) 之间循环转换。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**弹窗** 或 **弹窗 + 复制**（便于查看解析结果）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `颜色格式转换`（内部引用为 `script-颜色格式转换`）。"
+    },
+    {
+      "id": "remove-line-numbers",
+      "slug": "remove-line-numbers",
+      "name": "移除行号",
+      "description": "移除行首的 `1. `、`1) `、`1、` 或 `1\\t` 形式行号，保留正文与原有换行符",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "行顺序",
+        "文本整理",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/remove-line-numbers.json",
+      "detail": "移除行首的 `1. `、`1) `、`1、` 或 `1\\t` 形式行号，保留正文与原有换行符。\n\n- 语言：JavaScript（无需额外运行时）\n- 建议输出方式：**直接替换**\n- `1. `、`1) ` 与 `1\\t` 要求序号后紧跟空白，中文顿号 `1、` 允许直接接正文；因此 `1.2 版本` 这类内容不会被误删。\n- 仅处理选中文本，不访问网络；导入后在规则中选择动作 `移除行号`（内部引用为 `script-移除行号`）。"
+    },
+    {
+      "id": "blockquote",
+      "slug": "blockquote",
+      "name": "引用",
+      "description": "将选中各行转换为 Markdown 引用",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "Markdown",
+        "多行",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/blockquote.json",
+      "detail": "将选中各行转换为 Markdown 引用。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `引用`（内部引用为 `script-引用`）。"
+    },
+    {
+      "id": "numbered-list",
+      "slug": "numbered-list",
+      "name": "有序列表",
+      "description": "将非空行转换为 Markdown 有序列表",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "Markdown",
+        "多行",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/numbered-list.json",
+      "detail": "将非空行转换为 Markdown 有序列表。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `有序列表`（内部引用为 `script-有序列表`）。"
+    },
+    {
+      "id": "rtrim-lines",
+      "slug": "rtrim-lines",
+      "name": "右侧修剪行",
+      "description": "去除每行结尾的空白字符",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "空白",
+        "多行",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/rtrim-lines.json",
+      "detail": "去除每行结尾的空白字符。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `右侧修剪行`（内部引用为 `script-右侧修剪行`）。"
+    },
+    {
+      "id": "open-in-notepad",
+      "slug": "open-in-notepad",
+      "name": "在记事本中打开",
+      "description": "将选中文本写入临时 UTF-8 文件并用记事本打开",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "Windows",
+        "PowerShell"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "powershell"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/open-in-notepad.json",
+      "detail": "将选中文本写入临时 UTF-8 文件并用记事本打开。\n\n- 语言：PowerShell（需本机安装 PowerShell）\n- 建议输出方式：**无输出**（脚本只触发系统操作，不产生文本结果）\n- 平台：仅限 Windows：将选中文本写入临时 UTF-8 文件并调用系统记事本打开。\n- 导入后在规则中选择动作 `在记事本中打开`（内部引用为 `script-在记事本中打开`）。"
+    },
+    {
       "id": "cnki-search",
       "slug": "cnki-search",
       "name": "知网",
@@ -239,6 +1376,613 @@
       "itemCount": 1,
       "packageUrl": "packages/cnki-search.json",
       "detail": "在默认浏览器中打开中国知网 KNS8s 主题检索结果页。\n\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文关键词可直接划选使用。\n- 默认按「主题」检索（`kw`）；如需按其他字段检索，可在 URL 后追加 `&korder=AU`（作者）、`&korder=TI`（篇名）、`&korder=KY`（关键词）、`&korder=AB`（摘要）等。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `知网`（内部引用为 `searcher-知网`）绑定到习惯的触发方式。\n- 查看题录与摘要通常无需登录；下载全文或查看完整摘要需校园网 IP 或机构账号授权，频繁检索可能触发人机验证。"
+    },
+    {
+      "id": "straighten-quotes",
+      "slug": "straighten-quotes",
+      "name": "直引号",
+      "description": "将弯引号和弯撇号转换为 ASCII 直引号",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "规范化",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/straighten-quotes.json",
+      "detail": "将弯引号和弯撇号转换为 ASCII 直引号。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `直引号`（内部引用为 `script-直引号`）。"
+    },
+    {
+      "id": "chinese-number-to-arabic",
+      "slug": "chinese-number-to-arabic",
+      "name": "中文数字转阿拉伯数字",
+      "description": "将文本中的中文数字转换为阿拉伯数字，支持「二〇二六」逐位年份读法与「十二」「一万二千三百四十五」位值读法",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "中文排版",
+        "文本整理",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/chinese-number-to-arabic.json",
+      "detail": "将文本中的中文数字转换为阿拉伯数字，支持「二〇二六」逐位年份读法与「十二」「一万二千三百四十五」位值读法。\n\n- 语言：JavaScript（无需额外运行时）\n- 建议输出方式：**直接替换**\n- 示例：`二〇二六年十二月二十八日` → `2026年12月28日`；`一万二千三百四十五` → `12345`。\n- 注意：这是通用文本替换，不区分语义语境；像「万一」这类普通词语也会被当作数字转换，建议仅用于日期、金额、数量等明确场景。\n- 仅处理选中文本，不访问网络；导入后在规则中选择动作 `中文数字转阿拉伯数字`（内部引用为 `script-中文数字转阿拉伯数字`）。"
+    },
+    {
+      "id": "cjk-spacing",
+      "slug": "cjk-spacing",
+      "name": "中英文自动加空格",
+      "description": "在中文与英文/数字之间自动补一个空格，已有空格不重复添加，中文标点不受影响",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "中文排版",
+        "文本整理",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/cjk-spacing.json",
+      "detail": "在中文与英文/数字之间自动补一个空格，已有空格不重复添加，中文标点不受影响。\n\n- 语言：JavaScript（无需额外运行时）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」预览）\n- 示例：`使用Chrome浏览器看2026年报告` → `使用 Chrome 浏览器看 2026 年报告`\n- 仅处理 CJK 汉字与 ASCII 字母/数字相邻处，中文标点前后不加空格。\n- 仅处理选中文本，不访问网络；导入后在规则中选择动作 `中英文自动加空格`（内部引用为 `script-中英文自动加空格`）。"
+    },
+    {
+      "id": "ltrim-lines",
+      "slug": "ltrim-lines",
+      "name": "左侧修剪行",
+      "description": "去除每行开头的空白字符",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "空白",
+        "多行",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/ltrim-lines.json",
+      "detail": "去除每行开头的空白字符。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `左侧修剪行`（内部引用为 `script-左侧修剪行`）。"
+    },
+    {
+      "id": "base64-encode",
+      "slug": "base64-encode",
+      "name": "Base64 编码",
+      "description": "将选中文本进行 Base64 编码",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "编解码",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/base64-encode.json",
+      "detail": "将选中文本进行 Base64 编码。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `Base64 编码`（内部引用为 `script-Base64 编码`）。"
+    },
+    {
+      "id": "base64-decode",
+      "slug": "base64-decode",
+      "name": "Base64 解码",
+      "description": "将选中文本从 Base64 编码解码",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "编解码",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/base64-decode.json",
+      "detail": "将选中文本从 Base64 编码解码。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `Base64 解码`（内部引用为 `script-Base64 解码`）。"
+    },
+    {
+      "id": "markdown-caution",
+      "slug": "markdown-caution",
+      "name": "CAUTION",
+      "description": "关于某些操作的风险或负面结果的告知",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "Markdown",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/markdown-caution.json",
+      "detail": "关于某些操作的风险或负面结果的告知。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 注意：扩展语法\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `CAUTION`（内部引用为 `script-CAUTION`）。"
+    },
+    {
+      "id": "csv-to-json",
+      "slug": "csv-to-json",
+      "name": "CSV 转 JSON",
+      "description": "将带标题行的 CSV 转换为格式化 JSON",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "JSON",
+        "Python"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "python"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/csv-to-json.json",
+      "detail": "将带标题行的 CSV 转换为格式化 JSON。\n\n- 语言：Python（需本机安装 Python 3）\n- 建议输出方式：**弹窗** 或 **弹窗 + 复制**（便于查看解析结果）\n- 导入后在规则中选择动作 `CSV 转 JSON`（内部引用为 `script-CSV 转 JSON`）。"
+    },
+    {
+      "id": "h1",
+      "slug": "h1",
+      "name": "H1",
+      "description": "Markdown 一级标题",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "Markdown",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/h1.json",
+      "detail": "Markdown 一级标题。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `H1`（内部引用为 `script-H1`）。"
+    },
+    {
+      "id": "h2",
+      "slug": "h2",
+      "name": "H2",
+      "description": "Markdown 二级标题",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "Markdown",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/h2.json",
+      "detail": "Markdown 二级标题。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `H2`（内部引用为 `script-H2`）。"
+    },
+    {
+      "id": "h3",
+      "slug": "h3",
+      "name": "H3",
+      "description": "Markdown 三级标题",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "Markdown",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/h3.json",
+      "detail": "Markdown 三级标题。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `H3`（内部引用为 `script-H3`）。"
+    },
+    {
+      "id": "markdown-important",
+      "slug": "markdown-important",
+      "name": "IMPORTANT",
+      "description": "用户需要了解以实现其目标的关键信息",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "Markdown",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/markdown-important.json",
+      "detail": "用户需要了解以实现其目标的关键信息。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 注意：扩展语法\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `IMPORTANT`（内部引用为 `script-IMPORTANT`）。"
+    },
+    {
+      "id": "json-to-csv",
+      "slug": "json-to-csv",
+      "name": "JSON 转 CSV",
+      "description": "将扁平 JSON 对象转换为带标题行的 CSV",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "JSON",
+        "Python"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "python"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/json-to-csv.json",
+      "detail": "将扁平 JSON 对象转换为带标题行的 CSV。\n\n- 语言：Python（需本机安装 Python 3）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 导入后在规则中选择动作 `JSON 转 CSV`（内部引用为 `script-JSON 转 CSV`）。"
+    },
+    {
+      "id": "unescape-json-string",
+      "slug": "unescape-json-string",
+      "name": "JSON 字符串反转义",
+      "description": "将 JSON 字符串字面量反转义为普通文本",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "JSON",
+        "编解码",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/unescape-json-string.json",
+      "detail": "将 JSON 字符串字面量反转义为普通文本。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `JSON 字符串反转义`（内部引用为 `script-JSON 字符串反转义`）。"
+    },
+    {
+      "id": "escape-json-string",
+      "slug": "escape-json-string",
+      "name": "JSON 字符串转义",
+      "description": "将选中文本编码为有效的 JSON 字符串字面量",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "JSON",
+        "编解码",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/escape-json-string.json",
+      "detail": "将选中文本编码为有效的 JSON 字符串字面量。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `JSON 字符串转义`（内部引用为 `script-JSON 字符串转义`）。"
+    },
+    {
+      "id": "markdown-table-to-tsv",
+      "slug": "markdown-table-to-tsv",
+      "name": "Markdown 表格转 TSV",
+      "description": "将 Markdown 表格转换为制表符分隔文本，自动跳过分隔行并还原转义的竖线",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "表格",
+        "Markdown",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/markdown-table-to-tsv.json",
+      "detail": "将 Markdown 表格转换为制表符分隔文本，自动跳过分隔行并还原转义的竖线。\n\n- 语言：JavaScript（无需额外运行时）\n- 建议输出方式：**直接替换**（可直接粘贴到 Excel / WPS 分列）\n- 跳过 `| --- | --- |` 这类分隔行，保留表头行。\n- 仅处理选中文本，不访问网络；导入后在规则中选择动作 `Markdown 表格转 TSV`（内部引用为 `script-Markdown 表格转 TSV`）。"
+    },
+    {
+      "id": "mybatis-log",
+      "slug": "mybatis-log",
+      "name": "MyBatis 日志",
+      "description": "解析 MyBatis 日志，提取带参数的 SQL 语句",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "开发",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/mybatis-log.json",
+      "detail": "解析 MyBatis 日志，提取带参数的 SQL 语句。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**弹窗** 或 **弹窗 + 复制**（便于查看解析结果）\n- 注意：未适配不同数据库方言\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `MyBatis 日志`（内部引用为 `script-MyBatis 日志`）。"
+    },
+    {
+      "id": "markdown-note",
+      "slug": "markdown-note",
+      "name": "NOTE",
+      "description": "用户应了解的有用信息",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "Markdown",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/markdown-note.json",
+      "detail": "用户应了解的有用信息。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 注意：扩展语法\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `NOTE`（内部引用为 `script-NOTE`）。"
+    },
+    {
+      "id": "markdown-tip",
+      "slug": "markdown-tip",
+      "name": "TIP",
+      "description": "有助于更好地完成任务的建议",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "Markdown",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/markdown-tip.json",
+      "detail": "有助于更好地完成任务的建议。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 注意：扩展语法\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `TIP`（内部引用为 `script-TIP`）。"
+    },
+    {
+      "id": "tsv-to-markdown-table",
+      "slug": "tsv-to-markdown-table",
+      "name": "TSV 转 Markdown 表格",
+      "description": "将制表符分隔的多行文本转换为 Markdown 表格，首行作为表头并自动补齐缺失列",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "表格",
+        "Markdown",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/tsv-to-markdown-table.json",
+      "detail": "将制表符分隔的多行文本转换为 Markdown 表格，首行作为表头并自动补齐缺失列。\n\n- 语言：JavaScript（无需额外运行时）\n- 建议输出方式：**直接替换**\n- 单元格中的 `|` 会自动转义为 `\\|`；列数不足的行自动补空单元格。\n- 仅处理选中文本，不访问网络；导入后在规则中选择动作 `TSV 转 Markdown 表格`（内部引用为 `script-TSV 转 Markdown 表格`）。"
+    },
+    {
+      "id": "normalize-unicode",
+      "slug": "normalize-unicode",
+      "name": "Unicode 规范化",
+      "description": "将选中文本规范化为 Unicode NFC 形式",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "规范化",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/normalize-unicode.json",
+      "detail": "将选中文本规范化为 Unicode NFC 形式。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `Unicode 规范化`（内部引用为 `script-Unicode 规范化`）。"
+    },
+    {
+      "id": "unicode-inspector",
+      "slug": "unicode-inspector",
+      "name": "Unicode 检查",
+      "description": "列出每个字符的码位、可见形式、Unicode 名称和类别",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "开发",
+        "Python"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "python"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/unicode-inspector.json",
+      "detail": "列出每个字符的码位、可见形式、Unicode 名称和类别。\n\n- 语言：Python（需本机安装 Python 3）\n- 建议输出方式：**弹窗** 或 **弹窗 + 复制**（便于查看解析结果）\n- 导入后在规则中选择动作 `Unicode 检查`（内部引用为 `script-Unicode 检查`）。"
+    },
+    {
+      "id": "url-encode",
+      "slug": "url-encode",
+      "name": "URL 编码",
+      "description": "将选中文本进行 URL 编码",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "编解码",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/url-encode.json",
+      "detail": "将选中文本进行 URL 编码。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 编码范围：按完整 URL 处理（`encodeURI`），保留 `: / ? & = #` 等结构字符；若要编码参数值中的 `&`、`=` 等字符，请改用「URL 编码 / 解码」。\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `URL 编码`（内部引用为 `script-URL 编码`）。"
+    },
+    {
+      "id": "url-decode",
+      "slug": "url-decode",
+      "name": "URL 解码",
+      "description": "将选中文本从 URL 编码解码",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "编解码",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/url-decode.json",
+      "detail": "将选中文本从 URL 编码解码。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 与「URL 编码」配套（`decodeURI`），不解码查询参数中的 `%26`、`%3D` 等结构字符；若需解码参数值，请改用「URL 编码 / 解码」。\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `URL 解码`（内部引用为 `script-URL 解码`）。"
+    },
+    {
+      "id": "markdown-warning",
+      "slug": "markdown-warning",
+      "name": "WARNING",
+      "description": "需要用户立即注意以避免问题的紧急信息",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "Markdown",
+        "JavaScript"
+      ],
+      "featured": false,
+      "updated": "2026-12-28",
+      "category": "script",
+      "types": [
+        "scripts"
+      ],
+      "langs": [
+        "javascript"
+      ],
+      "itemCount": 1,
+      "packageUrl": "packages/markdown-warning.json",
+      "detail": "需要用户立即注意以避免问题的紧急信息。\n\n- 语言：JavaScript（无需额外运行时，客户端内置 Node.js / Deno 执行）\n- 建议输出方式：**直接替换**（也可用「弹窗 + 复制」先预览）\n- 注意：扩展语法\n- 仅处理选中文本，不访问网络。\n- 导入后在规则中选择动作 `WARNING`（内部引用为 `script-WARNING`）。"
     },
     {
       "id": "iqiyi-search",
@@ -581,7 +2325,7 @@
       "id": "explorer-search",
       "slug": "explorer-search",
       "name": "使用资源管理器搜索",
-      "description": "用选中的关键词直接打开 Windows 资源管理器的本机文件搜索，无需先打开文件夹。",
+      "description": "自动打开 Windows 资源管理器搜索窗口，粘贴选中关键词并回车执行本机文件搜索。",
       "version": "1.0.0",
       "author": "RustyText",
       "tags": [
@@ -600,7 +2344,7 @@
       ],
       "itemCount": 1,
       "packageUrl": "packages/explorer-search.json",
-      "detail": "选中关键词后调用 Windows `search-ms:` 协议，在资源管理器中弹出本机搜索窗口，仅在本机执行、不访问网络。\n\n- 语言：PowerShell（使用系统自带 Windows PowerShell 即可）\n- 建议输出方式：**无输出**（脚本只弹出搜索窗口，不产生文本结果）\n- 导入后在规则中将动作绑定为 `script-使用资源管理器搜索`（或在规则的动作列表里选择「使用资源管理器搜索」）。"
+      "detail": "选中关键词后，自动打开资源管理器搜索窗口，将关键词复制到剪贴板并自动聚焦搜索框、粘贴、回车，直接执行本机文件搜索。仅在本机执行、不访问网络。\n\n> 说明：本机 `search-ms:` 协议注册异常（会弹出「Windows 找不到文件 '(null)'」），因此改用「打开搜索主页 + 自动按键」方式绕开协议缺陷。执行期间会短暂前置该窗口，约 2 秒；脚本只有在确认前台窗口就是新打开的搜索窗口时才会发送按键，焦点不符会直接报错而不向其他应用输入文字。搜索结果范围取决于窗口默认位置。\n\n- 语言：PowerShell（使用系统自带 Windows PowerShell 即可）\n- 建议输出方式：**复制**（保持默认即可；脚本输出关键词，客户端将其写入剪贴板，内容与已粘贴的关键词一致）\n- 导入后在规则中将动作绑定为 `script-使用资源管理器搜索`（或在规则的动作列表里选择「使用资源管理器搜索」）。"
     },
     {
       "id": "taobao-search",
@@ -1089,7 +2833,7 @@
       ],
       "itemCount": 1,
       "packageUrl": "packages/url-codec.json",
-      "detail": "仅处理选中文本，不访问网络。\r\n\r\n- 语言：JavaScript（无需额外运行时）\r\n- 建议输出方式：直接替换 或 复制"
+      "detail": "自动判断：文本含 `%` 时尝试 URL 解码，否则进行 URL 编码；解码失败时原样返回文本。使用 `encodeURIComponent` / `decodeURIComponent`，适用于链接参数值。仅处理选中文本，不访问网络。\r\n\r\n- 语言：JavaScript（无需额外运行时）\r\n- 建议输出方式：**直接替换**（也可用「复制」）\r\n- 导入后在快捷方式的规则里选择动作 `URL 编解码`（内部引用为 `script-URL 编解码`）。"
     },
     {
       "id": "x-search",

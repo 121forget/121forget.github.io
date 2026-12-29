@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "小写",
+      "lang": "javascript",
+      "script": "function process(data) {\n  return data.selection.toLowerCase();\n}\n",
+      "icon": "TextAa"
+    }
+  ]
+}

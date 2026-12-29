@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "JSON 字符串转义",
+      "lang": "javascript",
+      "script": "function process(data) {\n  return JSON.stringify(data.selection);\n}\n",
+      "icon": "BracketsCurly"
+    }
+  ]
+}

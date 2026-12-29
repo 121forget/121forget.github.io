@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "去除空行",
+      "lang": "javascript",
+      "script": "function process(data) {\n  return data.selection.replace(/^\\s*$[\\r\\n]+/gm, '');\n}\n",
+      "icon": "ArrowsInLineVertical"
+    }
+  ]
+}

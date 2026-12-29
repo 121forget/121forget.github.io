@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "使用 Arke 搜索",
+      "lang": "powershell",
+      "script": "$ErrorActionPreference = 'Stop'\n$ProgressPreference = 'SilentlyContinue'\n\nif ([string]::IsNullOrWhiteSpace($selection)) {\n  throw 'Query is empty'\n}\n\n$query = $selection.Trim()\n# 可选：自动查找失败时，在此填入 arke.exe 的完整路径（如 'D:\\Tools\\arke.exe'）\n$customPath = ''\n\n$exe = $null\nif ($customPath -and (Test-Path -LiteralPath $customPath)) {\n  $exe = $customPath\n} else {\n  foreach ($p in @(Get-Process -ErrorAction SilentlyContinue)) {\n    try {\n      if ($p.Path -and $p.Path -like '*arke*.exe') { $exe = $p.Path; break }\n    } catch {}\n  }\n}\n\nif (-not $exe) {\n  $candidates = @(\n    \"$env:LOCALAPPDATA\\Programs\\Arke\\arke.exe\",\n    \"$env:ProgramFiles\\Arke\\arke.exe\",\n    \"${env:ProgramFiles(x86)}\\Arke\\arke.exe\",\n    \"$env:USERPROFILE\\scoop\\apps\\arke\\current\\arke.exe\"\n  )\n  foreach ($c in $candidates) {\n    if ($c -and (Test-Path -LiteralPath $c)) { $exe = $c; break }\n  }\n}\n\nif (-not $exe) {\n  throw 'Arke executable not found. Start Arke first or set $customPath.'\n}\n\n& $exe --search $query\nWrite-Output $query\n",
+      "icon": "MagnifyingGlass"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "右侧修剪行",
+      "lang": "javascript",
+      "script": "function process(data) {\n  return data.selection.replace(/[ \\t]+$/gm, '');\n}\n",
+      "icon": "ArrowLineRight"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "行交集（与剪贴板）",
+      "lang": "javascript",
+      "script": "function process(data) {\n  const text = data && typeof data.selection === 'string' ? data.selection : '';\n  const clipboard = data && typeof data.clipboard === 'string' ? data.clipboard : '';\n  if (!clipboard.trim()) return text;\n  const right = new Set(clipboard.split(/\\r\\n|\\n|\\r/).map(s => s.trim()).filter(Boolean));\n  const left = [...new Set(text.split(/\\r\\n|\\n|\\r/).map(s => s.trim()).filter(Boolean))];\n  const result = left.filter(line => right.has(line));\n  return result.length ? result.join('\\n') : text;\n}\n",
+      "icon": "Intersect"
+    }
+  ]
+}

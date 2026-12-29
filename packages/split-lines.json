@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "拆分行",
+      "lang": "javascript",
+      "script": "function process(data) {\n  return data.selection.replace(/\\s+/g, '\\n');\n}\n",
+      "icon": "List"
+    }
+  ]
+}

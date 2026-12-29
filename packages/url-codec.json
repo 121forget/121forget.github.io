@@ -4,7 +4,8 @@
     {
       "id": "URL 编解码",
       "lang": "javascript",
-      "script": "function process(data) {\n  const text = (data && typeof data.selection === 'string' ? data.selection : '').trim();\n  try {\n    return text.includes('%') ? decodeURIComponent(text) : encodeURIComponent(text);\n  } catch (err) {\n    return text;\n  }\n}"
+      "script": "function process(data) {\n  const text = (data && typeof data.selection === 'string' ? data.selection : '').trim();\n  try {\n    return text.includes('%') ? decodeURIComponent(text) : encodeURIComponent(text);\n  } catch (err) {\n    return text;\n  }\n}",
+      "icon": "ArrowsLeftRight"
     }
   ]
 }
