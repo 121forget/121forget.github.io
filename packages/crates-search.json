@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "crates.io 搜索",
+      "url": "https://crates.io/search?q={{selection}}"
+    }
+  ]
+}

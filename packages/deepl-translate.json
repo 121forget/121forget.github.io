@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "DeepL 英译中",
+      "url": "https://www.deepl.com/zh/translator#en/zh/{{selection}}"
+    }
+  ]
+}

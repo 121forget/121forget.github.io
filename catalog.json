@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T02:01:21.221Z",
-  "total": 120,
+  "generatedAt": "2026-12-29T02:35:35.460Z",
+  "total": 140,
   "categories": {
     "script": {
       "label": "脚本",
@@ -109,6 +109,72 @@
       "detail": "在浏览器中打开 GitHub 代码搜索。\r\n\r\n- 占位符：`{{selection}}` 会被替换为选中文本\r\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段。"
     },
     {
+      "id": "baidu-images",
+      "slug": "baidu-images",
+      "name": "百度图片",
+      "description": "选中关键词后在百度图片中搜索相关图片与壁纸素材。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "搜索",
+        "图片"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/baidu-images.json",
+      "detail": "在默认浏览器中打开百度图片搜索结果页。\n\n- 输出方式：**跟随动作**（调用系统默认浏览器打开目标网页，不替换选中文本、不写入剪贴板）。\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文与空格可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `百度图片`（内部引用为 `searcher-百度图片`）绑定到习惯的触发方式。\n- 说明：已通过真实浏览器渲染验证：标题与搜索框均正确带入关键词并展示图片筛选结果。"
+    },
+    {
+      "id": "juejin-search",
+      "slug": "juejin-search",
+      "name": "掘金搜索",
+      "description": "选中技术关键词后在掘金社区搜索文章、课程与标签。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "搜索",
+        "技术文档"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/juejin-search.json",
+      "detail": "在默认浏览器中打开掘金搜索结果页（综合排序）。\n\n- 输出方式：**跟随动作**（调用系统默认浏览器打开目标网页，不替换选中文本、不写入剪贴板）。\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文与空格可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `掘金搜索`（内部引用为 `searcher-掘金搜索`）绑定到习惯的触发方式。\n- 说明：已通过真实浏览器渲染验证：掘金使用 query 参数（非 q），结果正常展示。"
+    },
+    {
+      "id": "sspai-search",
+      "slug": "sspai-search",
+      "name": "少数派搜索",
+      "description": "选中关键词后在少数派（sspai）搜索效率工具、数码与应用文章。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "搜索",
+        "效率"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/sspai-search.json",
+      "detail": "在默认浏览器中打开少数派搜索结果页（文章/社区标签页）。\n\n- 输出方式：**跟随动作**（调用系统默认浏览器打开目标网页，不替换选中文本、不写入剪贴板）。\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文与空格可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `少数派搜索`（内部引用为 `searcher-少数派搜索`）绑定到习惯的触发方式。\n- 说明：已通过真实浏览器渲染验证：参数为 q（不是 keyword，也不是 /search/post/ 路径），结果列表正常展示。"
+    },
+    {
       "id": "arke-search",
       "slug": "arke-search",
       "name": "使用 Arke 搜索",
@@ -133,6 +199,384 @@
       "itemCount": 1,
       "packageUrl": "packages/arke-search.json",
       "detail": "调用 [Arke](https://github.com/Koimsurai/Arke) 文件管理器官方支持的 `--search` 参数，在新窗口中对整台电脑搜索选中的关键词（等同于在 Arke 中按 `Ctrl+K` 后输入并搜索）。仅在本机执行、不访问网络。\n\n- 语言：PowerShell（使用系统自带 Windows PowerShell 即可）\n- 建议输出方式：**复制**（默认即可；脚本输出关键词，客户端将其写入剪贴板作为附带便利。若不希望改变剪贴板内容，可在规则输出设置中选择「无输出」）\n- 行为特点：\n  - 直接使用 Arke 官方 CLI，**不模拟键盘、不依赖剪贴板粘贴、不抢焦点**，因此不会触发按键模拟类的安全软件告警。\n  - 在**新窗口**中打开搜索结果，不影响你当前 Arke 窗口的标签页和浏览位置。\n  - 自动查找 Arke 可执行文件：优先从正在运行的 Arke 进程获取路径（兼容便携版路径带版本号的情况），其次查找常见安装目录（`%LOCALAPPDATA%\\Programs\\Arke`、`Program Files`、Scoop）。若你的 Arke 放在其他位置且未运行，可在动作编辑器的脚本顶部把 `$customPath` 设为 `arke.exe` 的完整路径。\n- 导入后在规则中将动作绑定为 `script-使用 Arke 搜索`（或在规则的动作列表里选择「使用 Arke 搜索」）。"
+    },
+    {
+      "id": "qwen-chat",
+      "slug": "qwen-chat",
+      "name": "通义千问提问",
+      "description": "打开通义千问并把选中文本作为问题直接发送提问（注意：会自动发出，非仅预填）。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "AI",
+        "提问"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/qwen-chat.json",
+      "detail": "在默认浏览器中打开通义千问（www.qianwen.com），自动将选中文本作为新对话问题发送并生成回答。\n\n- 输出方式：**跟随动作**（调用系统默认浏览器打开目标网页，不替换选中文本、不写入剪贴板）。\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文与空格可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `通义千问提问`（内部引用为 `searcher-通义千问提问`）绑定到习惯的触发方式。\n- 说明：已通过真实浏览器渲染验证：千问网页原生支持 ?q= 参数，打开后会直接提交问题并生成回答，请避免选中敏感内容直接使用。\n- 说明：若只想预填后手动修改再发送，请改用 Kimi 提问动作。"
+    },
+    {
+      "id": "arxiv-search",
+      "slug": "arxiv-search",
+      "name": "arXiv 搜索",
+      "description": "选中论文题目、作者或关键词后在 arXiv 预印本平台按全字段检索论文。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "搜索",
+        "学术"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/arxiv-search.json",
+      "detail": "在默认浏览器中打开 arXiv 全字段（all fields）论文搜索结果页。\n\n- 输出方式：**跟随动作**（调用系统默认浏览器打开目标网页，不替换选中文本、不写入剪贴板）。\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文与空格可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `arXiv 搜索`（内部引用为 `searcher-arXiv 搜索`）绑定到习惯的触发方式。\n- 说明：已通过真实浏览器渲染验证：query 与 searchtype=all 参数生效并展示结果列表。"
+    },
+    {
+      "id": "chatgpt-chat",
+      "slug": "chatgpt-chat",
+      "name": "ChatGPT 提问",
+      "description": "打开 ChatGPT 新对话并将选中文本预填到输入框（需可访问 ChatGPT 的网络与登录账号）。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "AI",
+        "提问"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/chatgpt-chat.json",
+      "detail": "在默认浏览器中打开 ChatGPT 新对话页，通过前端 prompt 参数把选中文本带入输入框，确认后手动发送。\n\n- 输出方式：**跟随动作**（调用系统默认浏览器打开目标网页，不替换选中文本、不写入剪贴板）。\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文与空格可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `ChatGPT 提问`（内部引用为 `searcher-ChatGPT 提问`）绑定到习惯的触发方式。\n- 说明：ChatGPT 网页前端原生识别 prompt（及兼容的 q）参数用于预填输入框，并非依赖插件；该行为非 OpenAI 正式承诺的长期公开 API，未来可能调整。\n- 说明：需网络可正常访问 chatgpt.com 且浏览器已登录账号；当前测试环境无法连通 ChatGPT，未做真机渲染复测。"
+    },
+    {
+      "id": "crates-search",
+      "slug": "crates-search",
+      "name": "crates.io 搜索",
+      "description": "选中 crate 名称或关键词后在 Rust 官方包仓库 crates.io 搜索库。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "搜索",
+        "开发工具",
+        "包管理"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/crates-search.json",
+      "detail": "在默认浏览器中打开 crates.io 搜索结果页（Rust 包）。\n\n- 输出方式：**跟随动作**（调用系统默认浏览器打开目标网页，不替换选中文本、不写入剪贴板）。\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文与空格可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `crates.io 搜索`（内部引用为 `searcher-crates.io 搜索`）绑定到习惯的触发方式。\n- 说明：已通过真实浏览器渲染验证：参数 q 能正确带出 crate 结果列表。"
+    },
+    {
+      "id": "csdn-search",
+      "slug": "csdn-search",
+      "name": "CSDN 搜索",
+      "description": "选中技术问题或关键词后在 CSDN 搜索博客文章与下载资源。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "搜索",
+        "技术文档"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/csdn-search.json",
+      "detail": "在默认浏览器中打开 CSDN 全站搜索结果页。\n\n- 输出方式：**跟随动作**（调用系统默认浏览器打开目标网页，不替换选中文本、不写入剪贴板）。\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文与空格可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `CSDN 搜索`（内部引用为 `searcher-CSDN 搜索`）绑定到习惯的触发方式。\n- 说明：已通过真实浏览器渲染验证：参数 q 能正确渲染文章与资源结果。"
+    },
+    {
+      "id": "deepl-translate",
+      "slug": "deepl-translate",
+      "name": "DeepL 英译中",
+      "description": "选中英文单词或句子后在 DeepL 自动填入并按「英语 → 中文（简体）」翻译。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "翻译",
+        "词典"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/deepl-translate.json",
+      "detail": "在默认浏览器中打开 DeepL 翻译器，自动填入选中的英文内容并显示简体中文译文。\n\n- 输出方式：**跟随动作**（调用系统默认浏览器打开目标网页，不替换选中文本、不写入剪贴板）。\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文与空格可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `DeepL 英译中`（内部引用为 `searcher-DeepL 英译中`）绑定到习惯的触发方式。\n- 说明：已通过真实浏览器渲染验证：#en/zh/ 片段可正确设置源语言为英语、目标语言为中文并自动出译文（原文不会留在地址栏，DeepL 读取后会清除 hash）。\n- 说明：DeepL 网页版 hash 不支持 auto 自动检测源代码，故本动作固定为「英译中」，适合选中英文内容；中文译英文请使用 Google 翻译或必应翻译。"
+    },
+    {
+      "id": "gitee-search",
+      "slug": "gitee-search",
+      "name": "Gitee 搜索",
+      "description": "选中开源项目名或关键词后在 Gitee 代码托管平台搜索开源仓库。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "搜索",
+        "开发工具"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/gitee-search.json",
+      "detail": "在默认浏览器中打开 Gitee 搜索（so.gitee.com）的开源项目结果页。\n\n- 输出方式：**跟随动作**（调用系统默认浏览器打开目标网页，不替换选中文本、不写入剪贴板）。\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文与空格可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `Gitee 搜索`（内部引用为 `searcher-Gitee 搜索`）绑定到习惯的触发方式。\n- 说明：已通过真实浏览器渲染验证：自动跳转至 so.gitee.com 并展示匹配仓库列表。"
+    },
+    {
+      "id": "google-dictionary",
+      "slug": "google-dictionary",
+      "name": "Google 词典",
+      "description": "选中英文单词或术语后用 Google define: 词典运算符查询释义、音标与词性。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "翻译",
+        "词典"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/google-dictionary.json",
+      "detail": "在默认浏览器中打开 Google 搜索并执行 define:关键词 查询，展示词典释义卡片。\n\n- 输出方式：**跟随动作**（调用系统默认浏览器打开目标网页，不替换选中文本、不写入剪贴板）。\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文与空格可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `Google 词典`（内部引用为 `searcher-Google 词典`）绑定到习惯的触发方式。\n- 说明：define: 是 Google 搜索官方词典查询运算符，适合英文单词与术语。\n- 说明：Google 为境外服务，需网络可正常访问 Google。"
+    },
+    {
+      "id": "google-images",
+      "slug": "google-images",
+      "name": "Google 图片",
+      "description": "选中关键词后在 Google 图片中搜索相关图片。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "搜索",
+        "图片"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/google-images.json",
+      "detail": "在默认浏览器中打开 Google 图片搜索结果页（tbm=isch）。\n\n- 输出方式：**跟随动作**（调用系统默认浏览器打开目标网页，不替换选中文本、不写入剪贴板）。\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文与空格可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `Google 图片`（内部引用为 `searcher-Google 图片`）绑定到习惯的触发方式。\n- 说明：Google 为境外服务，需网络可正常访问 Google。"
+    },
+    {
+      "id": "kimi-chat",
+      "slug": "kimi-chat",
+      "name": "Kimi 提问",
+      "description": "将选中文本通过 Kimi 官方预填接口带入输入框（不自动发送，确认后手动发出）。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "AI",
+        "提问"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/kimi-chat.json",
+      "detail": "在默认浏览器中打开 Kimi，并把选中内容预填到对话输入框中，由你确认后再点击发送（或按回车）。\n\n- 输出方式：**跟随动作**（调用系统默认浏览器打开目标网页，不替换选中文本、不写入剪贴板）。\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文与空格可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `Kimi 提问`（内部引用为 `searcher-Kimi 提问`）绑定到习惯的触发方式。\n- 说明：已通过真实浏览器渲染验证：使用官方 _prefill_chat 接口，send_immediately=false 保证只预填不自动发送。\n- 说明：Kimi 普通 ?q= 参数不会填入输入框（网上的 ?q= 教程多依赖浏览器插件二次处理），因此不使用。"
+    },
+    {
+      "id": "npm-search",
+      "slug": "npm-search",
+      "name": "npm 搜索",
+      "description": "选中包名或关键词后在 npm 官方仓库搜索对应的前端/Node 包。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "搜索",
+        "开发工具",
+        "包管理"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/npm-search.json",
+      "detail": "在默认浏览器中打开 npm 官方包搜索结果页。\n\n- 输出方式：**跟随动作**（调用系统默认浏览器打开目标网页，不替换选中文本、不写入剪贴板）。\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文与空格可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `npm 搜索`（内部引用为 `searcher-npm 搜索`）绑定到习惯的触发方式。\n- 说明：首次打开可能出现 Cloudflare 人机验证，完成验证后显示包列表。"
+    },
+    {
+      "id": "pubmed-search",
+      "slug": "pubmed-search",
+      "name": "PubMed 搜索",
+      "description": "选中医学术语、疾病名或论文关键词后在 PubMed 生物医学文献库检索文献。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "搜索",
+        "学术",
+        "医学"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/pubmed-search.json",
+      "detail": "在默认浏览器中打开 PubMed 文献检索结果页。\n\n- 输出方式：**跟随动作**（调用系统默认浏览器打开目标网页，不替换选中文本、不写入剪贴板）。\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文与空格可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `PubMed 搜索`（内部引用为 `searcher-PubMed 搜索`）绑定到习惯的触发方式。\n- 说明：已通过 HTTP 实测返回对应关键词的 Search Results 页面。"
+    },
+    {
+      "id": "pypi-search",
+      "slug": "pypi-search",
+      "name": "PyPI 搜索",
+      "description": "选中库名或关键词后在 Python 官方包索引 PyPI 中检索项目。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "搜索",
+        "开发工具",
+        "包管理"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/pypi-search.json",
+      "detail": "在默认浏览器中打开 PyPI 包搜索结果页。\n\n- 输出方式：**跟随动作**（调用系统默认浏览器打开目标网页，不替换选中文本、不写入剪贴板）。\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文与空格可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `PyPI 搜索`（内部引用为 `searcher-PyPI 搜索`）绑定到习惯的触发方式。\n- 说明：PyPI 偶有反爬人机验证或网络波动，若遇到验证码按提示完成即可。"
+    },
+    {
+      "id": "rfc-search",
+      "slug": "rfc-search",
+      "name": "RFC 搜索",
+      "description": "选中 RFC 编号、协议名或关键词后在 RFC Editor 官方库检索标准文档。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "搜索",
+        "技术文档"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/rfc-search.json",
+      "detail": "在默认浏览器中打开 RFC Editor 官方搜索页（支持按编号、标题、作者或正文关键词检索）。\n\n- 输出方式：**跟随动作**（调用系统默认浏览器打开目标网页，不替换选中文本、不写入剪贴板）。\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文与空格可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `RFC 搜索`（内部引用为 `searcher-RFC 搜索`）绑定到习惯的触发方式。\n- 说明：已通过真实浏览器渲染验证：新入口 rfc-editor.org/search/?q= 正常返回结果（旧 datatracker /search/?q= 已 404，不使用）。"
+    },
+    {
+      "id": "stack-overflow-search",
+      "slug": "stack-overflow-search",
+      "name": "Stack Overflow 搜索",
+      "description": "选中技术问题或关键词后在 Stack Overflow 搜索相关问题与解答。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "搜索",
+        "技术文档"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/stack-overflow-search.json",
+      "detail": "在默认浏览器中打开 Stack Overflow 搜索结果页。\n\n- 输出方式：**跟随动作**（调用系统默认浏览器打开目标网页，不替换选中文本、不写入剪贴板）。\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文与空格可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `Stack Overflow 搜索`（内部引用为 `searcher-Stack Overflow 搜索`）绑定到习惯的触发方式。\n- 说明：首次打开或网络异常时可能出现 Cloudflare 人机验证页，按页面提示完成验证即可看到结果。\n- 说明：Stack Overflow 为境外站点，需网络可正常访问。"
+    },
+    {
+      "id": "steam-search",
+      "slug": "steam-search",
+      "name": "Steam 搜索",
+      "description": "选中游戏名称或关键词后在 Steam 官方商店检索游戏与 DLC。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "搜索",
+        "游戏"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/steam-search.json",
+      "detail": "在默认浏览器中打开 Steam 商店搜索结果页（term 参数）。\n\n- 输出方式：**跟随动作**（调用系统默认浏览器打开目标网页，不替换选中文本、不写入剪贴板）。\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文与空格可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `Steam 搜索`（内部引用为 `searcher-Steam 搜索`）绑定到习惯的触发方式。\n- 说明：term 为 Steam 商店官方搜索参数。当前测试环境直连 Steam 商店超时未出页面，需确保你的网络能正常访问 store.steampowered.com。"
+    },
+    {
+      "id": "v2ex-search",
+      "slug": "v2ex-search",
+      "name": "V2EX 搜索",
+      "description": "选中关键词后通过 SOV2EX 搜索引擎检索 V2EX 社区主题（国内可直接访问）。",
+      "version": "1.0.0",
+      "author": "RustyText",
+      "tags": [
+        "搜索",
+        "社区"
+      ],
+      "featured": false,
+      "updated": "2026-12-29",
+      "category": "site",
+      "types": [
+        "searchers"
+      ],
+      "langs": [],
+      "itemCount": 1,
+      "packageUrl": "packages/v2ex-search.json",
+      "detail": "在默认浏览器中打开 SOV2EX（V2EX 站内搜索引擎）结果页，检索 V2EX 讨论主题。\n\n- 输出方式：**跟随动作**（调用系统默认浏览器打开目标网页，不替换选中文本、不写入剪贴板）。\n- 占位符：`{{selection}}` 会被替换为选中文本，并由 RustyText 自动进行 URL 编码，中文与空格可直接划选使用。\n- 如需指定浏览器，可在导入后编辑该搜索项的 `browser` 字段（如 `chrome`、`edge`）。\n- 导入后在「全局快捷键 / 规则」中把动作 `V2EX 搜索`（内部引用为 `searcher-V2EX 搜索`）绑定到习惯的触发方式。\n- 说明：已通过真实浏览器渲染验证：?q= 参数正常返回数千条主题结果。\n- 说明：官方 www.v2ex.com 直连受限且其站内搜索亦依赖外部入口，故采用可直接访问的 SOV2EX 提供 V2EX 检索能力。"
     },
     {
       "id": "arabic-to-chinese-number",

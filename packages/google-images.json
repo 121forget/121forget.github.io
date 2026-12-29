@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "Google 图片",
+      "url": "https://www.google.com/search?tbm=isch&q={{selection}}"
+    }
+  ]
+}
