@@ -1,0 +1,13 @@
+{
+  "name": "去除空格",
+  "description": "去除选中文本中的所有空白字符（空格、制表符、换行符）",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "空白",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

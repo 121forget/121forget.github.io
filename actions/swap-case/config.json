@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "大小写互换",
+      "lang": "javascript",
+      "script": "function process(data) {\n  const text = data && data.selection;\n  if (typeof text !== 'string') {\n    throw new TypeError('selection must be a string');\n  }\n\n  let output = '';\n  for (const character of text) {\n    if (/[\\p{Lu}\\p{Lt}]/u.test(character)) {\n      output += character.toLowerCase();\n    } else if (/\\p{Ll}/u.test(character)) {\n      output += character.toUpperCase();\n    } else {\n      output += character;\n    }\n  }\n\n  return output;\n}\n",
+      "icon": "ArrowsLeftRight"
+    }
+  ]
+}

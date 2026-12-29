@@ -1,0 +1,14 @@
+{
+  "name": "反转行序",
+  "description": "反转各行顺序，不反转行内字符",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "行顺序",
+    "多行",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

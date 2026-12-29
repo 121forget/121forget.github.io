@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "提取手机号",
+      "lang": "javascript",
+      "script": "function process(data) {\n  const text = data && typeof data.selection === 'string' ? data.selection : '';\n  const matches = text.match(/\\b1[3-9]\\d{9}\\b/g) || [];\n  const unique = [...new Set(matches)];\n  return unique.length ? unique.join('\\n') : text;\n}\n",
+      "icon": "Phone"
+    }
+  ]
+}

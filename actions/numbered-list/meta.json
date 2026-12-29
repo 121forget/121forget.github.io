@@ -1,0 +1,14 @@
+{
+  "name": "有序列表",
+  "description": "将非空行转换为 Markdown 有序列表",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "Markdown",
+    "多行",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

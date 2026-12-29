@@ -1,0 +1,14 @@
+{
+  "name": "压缩 JSON",
+  "description": "校验 JSON 并去除无意义空白",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "JSON",
+    "格式化",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

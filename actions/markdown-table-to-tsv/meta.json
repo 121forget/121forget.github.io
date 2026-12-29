@@ -1,0 +1,14 @@
+{
+  "name": "Markdown 表格转 TSV",
+  "description": "将 Markdown 表格转换为制表符分隔文本，自动跳过分隔行并还原转义的竖线",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "表格",
+    "Markdown",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "Markdown 表格转 TSV",
+      "lang": "javascript",
+      "script": "function process(data) {\n  const text = data && typeof data.selection === 'string' ? data.selection : '';\n  const lines = text.split(/\\r\\n|\\n|\\r/).filter(line => /^\\s*\\|/.test(line) && /\\|\\s*$/.test(line));\n  if (!lines.length) return text;\n  function cells(line) {\n    const body = line.trim().replace(/^\\|/, '').replace(/\\|$/, '');\n    const out = [];\n    let cur = '';\n    for (let i = 0; i < body.length; i++) {\n      if (body[i] === '\\\\' && body[i + 1] === '|') { cur += '|'; i++; }\n      else if (body[i] === '|') { out.push(cur.trim()); cur = ''; }\n      else cur += body[i];\n    }\n    out.push(cur.trim());\n    return out;\n  }\n  const out = lines.map(line => {\n    const c = cells(line);\n    if (c.every(x => /^:?-{3,}:?$/.test(x))) return null;\n    return c.join('\\t');\n  }).filter(Boolean).join('\\n');\n  return out || text;\n}\n",
+      "icon": "Table"
+    }
+  ]
+}

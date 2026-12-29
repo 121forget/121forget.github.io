@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "格式化 JSON",
+      "lang": "javascript",
+      "script": "function process(data) {\n  return JSON.stringify(JSON.parse(data.selection), null, 2);\n}\n",
+      "icon": "BracketsCurly"
+    }
+  ]
+}

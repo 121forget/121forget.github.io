@@ -1,0 +1,13 @@
+{
+  "name": "JSON 转 CSV",
+  "description": "将扁平 JSON 对象转换为带标题行的 CSV",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "JSON",
+    "Python"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

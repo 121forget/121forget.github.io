@@ -1,0 +1,13 @@
+{
+  "name": "大小写互换",
+  "description": "互换大写与小写字母，不改变无大小写字符",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "大小写",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

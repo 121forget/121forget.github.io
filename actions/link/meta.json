@@ -1,0 +1,13 @@
+{
+  "name": "链接",
+  "description": "使用选中文本和剪贴板 URL 创建 Markdown 链接",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "Markdown",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "直引号",
+  "description": "将弯引号和弯撇号转换为 ASCII 直引号",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "规范化",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

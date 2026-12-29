@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "URL 编码",
+      "lang": "javascript",
+      "script": "function process(data) {\n  return encodeURI(data.selection);\n}\n",
+      "icon": "Link"
+    }
+  ]
+}

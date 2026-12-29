@@ -1,0 +1,14 @@
+{
+  "name": "中文数字转阿拉伯数字",
+  "description": "将文本中的中文数字转换为阿拉伯数字，支持「二〇二六」逐位年份读法与「十二」「一万二千三百四十五」位值读法",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "中文排版",
+    "文本整理",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

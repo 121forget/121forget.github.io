@@ -1,0 +1,14 @@
+{
+  "name": "格式化 JSON",
+  "description": "校验 JSON 并使用两个空格缩进进行格式化",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "JSON",
+    "格式化",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

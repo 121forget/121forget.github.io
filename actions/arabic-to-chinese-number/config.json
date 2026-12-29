@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "阿拉伯数字转中文数字",
+      "lang": "javascript",
+      "script": "function process(data) {\n  const text = data && typeof data.selection === 'string' ? data.selection : '';\n  const digits = ['零', '一', '二', '三', '四', '五', '六', '七', '八', '九'];\n  const units = ['', '十', '百', '千'];\n  const groupUnits = ['', '万', '亿'];\n\n  function convertGroup(n, keepLeadingOne) {\n    if (n === 0) return '';\n    let result = '';\n    let zeroPending = false;\n    let pos = 0;\n    while (n > 0) {\n      const d = n % 10;\n      if (d === 0) {\n        if (result) zeroPending = true;\n      } else {\n        if (zeroPending) {\n          result = '零' + result;\n          zeroPending = false;\n        }\n        result = digits[d] + units[pos] + result;\n      }\n      n = Math.floor(n / 10);\n      pos++;\n    }\n    if (!keepLeadingOne && result.startsWith('一十')) result = result.slice(1);\n    return result;\n  }\n\n  function convertInt(n) {\n    if (n === 0) return '零';\n    const groups = [];\n    while (n > 0) {\n      groups.push(n % 10000);\n      n = Math.floor(n / 10000);\n    }\n    let result = '';\n    for (let i = groups.length - 1; i >= 0; i--) {\n      const g = groups[i];\n      if (g === 0) {\n        if (result && i > 0) result += '零';\n        continue;\n      }\n      if (result.endsWith('零')) result = result.slice(0, -1);\n      if (result && g < 1000) result += '零';\n      result += convertGroup(g, i !== groups.length - 1) + groupUnits[i];\n    }\n    return result;\n  }\n\n  return text.replace(/\\d+/g, (token, offset, full) => {\n    if (/^(1\\d{3}|20\\d{2})$/.test(token) && full[offset + token.length] === '年') {\n      return Array.from(token, ch => ch === '0' ? '〇' : digits[Number(ch)]).join('');\n    }\n    return convertInt(Number(token));\n  });\n}\n",
+      "icon": "Hash"
+    }
+  ]
+}

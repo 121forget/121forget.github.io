@@ -1,0 +1,13 @@
+{
+  "name": "文本统计",
+  "description": "统计字素、非空白字符、词语、行数与 UTF-8 字节数",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "统计",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

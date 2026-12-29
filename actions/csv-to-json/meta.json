@@ -1,0 +1,13 @@
+{
+  "name": "CSV 转 JSON",
+  "description": "将带标题行的 CSV 转换为格式化 JSON",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "JSON",
+    "Python"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

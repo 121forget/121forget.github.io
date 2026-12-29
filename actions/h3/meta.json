@@ -1,0 +1,13 @@
+{
+  "name": "H3",
+  "description": "Markdown 三级标题",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "Markdown",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

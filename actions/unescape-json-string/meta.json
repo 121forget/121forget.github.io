@@ -1,0 +1,14 @@
+{
+  "name": "JSON 字符串反转义",
+  "description": "将 JSON 字符串字面量反转义为普通文本",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "JSON",
+    "编解码",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

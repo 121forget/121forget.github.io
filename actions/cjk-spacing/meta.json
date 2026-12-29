@@ -1,0 +1,14 @@
+{
+  "name": "中英文自动加空格",
+  "description": "在中文与英文/数字之间自动补一个空格，已有空格不重复添加，中文标点不受影响",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "中文排版",
+    "文本整理",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

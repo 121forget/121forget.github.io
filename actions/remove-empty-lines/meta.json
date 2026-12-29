@@ -1,0 +1,14 @@
+{
+  "name": "去除空行",
+  "description": "去除选中文本中的空行",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "空白",
+    "多行",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

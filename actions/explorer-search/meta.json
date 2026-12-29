@@ -1,6 +1,6 @@
 {
   "name": "使用资源管理器搜索",
-  "description": "用选中的关键词直接打开 Windows 资源管理器的本机文件搜索，无需先打开文件夹。",
+  "description": "自动打开 Windows 资源管理器搜索窗口，粘贴选中关键词并回车执行本机文件搜索。",
   "version": "1.0.0",
   "author": "RustyText",
   "category": "script",

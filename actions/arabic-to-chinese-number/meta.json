@@ -1,0 +1,14 @@
+{
+  "name": "阿拉伯数字转中文数字",
+  "description": "将文本中的非负整数转换为中文小写数字，支持万、亿分级与内部零的正确读法",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "中文排版",
+    "文本整理",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

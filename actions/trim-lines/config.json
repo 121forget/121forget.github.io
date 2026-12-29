@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "修剪行",
+      "lang": "javascript",
+      "script": "function process(data) {\n  return data.selection.replace(/^[ \\t]+|[ \\t]+$/gm, '');\n}\n",
+      "icon": "ArrowsInLineHorizontal"
+    }
+  ]
+}

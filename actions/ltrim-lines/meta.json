@@ -1,0 +1,14 @@
+{
+  "name": "左侧修剪行",
+  "description": "去除每行开头的空白字符",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "空白",
+    "多行",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

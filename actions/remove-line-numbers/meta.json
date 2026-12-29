@@ -1,0 +1,14 @@
+{
+  "name": "移除行号",
+  "description": "移除行首的 `1. `、`1) `、`1、` 或 `1\\t` 形式行号，保留正文与原有换行符",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "行顺序",
+    "文本整理",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

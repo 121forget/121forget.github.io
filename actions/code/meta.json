@@ -1,0 +1,14 @@
+{
+  "name": "代码",
+  "description": "将单行包裹为行内代码，将多行包裹为围栏代码块",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "Markdown",
+    "多行",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

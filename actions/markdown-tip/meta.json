@@ -1,0 +1,13 @@
+{
+  "name": "TIP",
+  "description": "有助于更好地完成任务的建议",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "Markdown",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

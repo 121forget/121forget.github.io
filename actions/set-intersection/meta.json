@@ -1,0 +1,14 @@
+{
+  "name": "行交集（与剪贴板）",
+  "description": "求选中文本与剪贴板按行去重后的交集，每行一条并保留原文顺序",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "集合运算",
+    "文本整理",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

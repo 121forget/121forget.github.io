@@ -1,0 +1,13 @@
+{
+  "name": "颜色格式转换",
+  "description": "在 HEX、RGB(A) 与 HSL(A) 之间循环转换",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "开发",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

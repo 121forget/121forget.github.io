@@ -1,0 +1,13 @@
+{
+  "name": "NOTE",
+  "description": "用户应了解的有用信息",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "Markdown",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

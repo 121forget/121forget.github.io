@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "CAUTION",
+      "lang": "javascript",
+      "script": "function process(data) {\n  const text = data && typeof data.selection === 'string' ? data.selection : '';\n  if (!text.trim()) return '';\n  return `\n> [!CAUTION]\n> ${text}`.trimStart();\n}\n",
+      "icon": "WarningOctagon"
+    }
+  ]
+}

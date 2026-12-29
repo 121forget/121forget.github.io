@@ -1,0 +1,14 @@
+{
+  "name": "降序排序行",
+  "description": "按降序排列行（自然顺序，忽略大小写）",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "行顺序",
+    "多行",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

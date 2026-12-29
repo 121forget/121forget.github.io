@@ -1,0 +1,15 @@
+{
+  "name": "使用 Arke 搜索",
+  "description": "调用 Arke 文件管理器的本机搜索，在新窗口中搜索选中关键词，不干扰当前窗口。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "搜索",
+    "系统",
+    "PowerShell",
+    "Arke"
+  ],
+  "featured": false,
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "格式化 XML",
+  "description": "校验并格式化 XML，同时保持混合文本内容不变",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "开发",
+    "格式化",
+    "Python"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

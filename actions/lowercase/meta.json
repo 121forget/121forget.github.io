@@ -1,0 +1,13 @@
+{
+  "name": "小写",
+  "description": "将选中文本转换为小写",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "大小写",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

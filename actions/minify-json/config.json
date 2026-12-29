@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "压缩 JSON",
+      "lang": "javascript",
+      "script": "function process(data) {\n  return JSON.stringify(JSON.parse(data.selection));\n}\n",
+      "icon": "ArrowsInSimple"
+    }
+  ]
+}

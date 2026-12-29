@@ -1,0 +1,13 @@
+{
+  "name": "CAUTION",
+  "description": "关于某些操作的风险或负面结果的告知",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "Markdown",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

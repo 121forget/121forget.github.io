@@ -1,0 +1,14 @@
+{
+  "name": "提取手机号",
+  "description": "从选中文本中提取中国大陆 11 位手机号，每行一条并去重",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "提取",
+    "文本整理",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

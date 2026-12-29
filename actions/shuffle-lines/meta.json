@@ -1,0 +1,14 @@
+{
+  "name": "随机打乱行",
+  "description": "使用无偏 Fisher–Yates 洗牌随机调整各行顺序",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "行顺序",
+    "多行",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "WARNING",
+  "description": "需要用户立即注意以避免问题的紧急信息",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "Markdown",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

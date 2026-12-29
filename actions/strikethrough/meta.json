@@ -1,0 +1,13 @@
+{
+  "name": "删除线",
+  "description": "Markdown 删除线",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "Markdown",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

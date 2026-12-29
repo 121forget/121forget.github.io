@@ -1,0 +1,14 @@
+{
+  "name": "行差集（与剪贴板）",
+  "description": "从选中文本中剔除同时出现在剪贴板中的行，每行一条并保留原文顺序",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "集合运算",
+    "文本整理",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

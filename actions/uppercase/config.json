@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "大写",
+      "lang": "javascript",
+      "script": "function process(data) {\n  return data.selection.toUpperCase();\n}\n",
+      "icon": "TextAa"
+    }
+  ]
+}

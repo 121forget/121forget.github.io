@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "添加行号",
+      "lang": "javascript",
+      "script": "function process(data) {\n  const text = data && typeof data.selection === 'string' ? data.selection : '';\n  let n = 0;\n  return text.split(/(\\r\\n|\\n|\\r)/).map(part => {\n    if (part === '\\r\\n' || part === '\\n' || part === '\\r') return part;\n    if (part.trim() === '') return part;\n    return `${++n}. ${part}`;\n  }).join('');\n}\n",
+      "icon": "ListNumbers"
+    }
+  ]
+}

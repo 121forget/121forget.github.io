@@ -1,0 +1,13 @@
+{
+  "name": "H2",
+  "description": "Markdown 二级标题",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "Markdown",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

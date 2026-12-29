@@ -1,0 +1,13 @@
+{
+  "name": "斜体",
+  "description": "Markdown 斜体",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "Markdown",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

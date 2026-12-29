@@ -1,0 +1,15 @@
+{
+  "name": "规范化空白",
+  "description": "去除每行首尾的空格和制表符，并将行内连续空格和制表符合并为一个空格",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "空白",
+    "规范化",
+    "多行",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "URL 解码",
+  "description": "将选中文本从 URL 编码解码",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "编解码",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "半角转全角",
+  "description": "将半角英文字母、数字、标点与空格转换为全角形式，用于特定排版或投稿格式要求",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "中文排版",
+    "文本整理",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

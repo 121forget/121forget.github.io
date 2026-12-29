@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "提取 IPv4 地址",
+      "lang": "javascript",
+      "script": "function process(data) {\n  const text = data && typeof data.selection === 'string' ? data.selection : '';\n  const re = /(?<![\\d.])(?:(?:25[0-5]|2[0-4]\\d|1\\d{2}|[1-9]?\\d)\\.){3}(?:25[0-5]|2[0-4]\\d|1\\d{2}|[1-9]?\\d)(?![\\d.])/g;\n  const matches = text.match(re) || [];\n  const unique = [...new Set(matches)];\n  return unique.length ? unique.join('\\n') : text;\n}\n",
+      "icon": "Globe"
+    }
+  ]
+}

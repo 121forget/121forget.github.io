@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "直引号",
+      "lang": "javascript",
+      "script": "function process(data) {\n  const text = data && data.selection;\n  if (typeof text !== 'string') {\n    throw new TypeError('selection must be a string');\n  }\n\n  return text.replace(/[‘’‚‛]/g, \"'\").replace(/[“”„‟]/g, '\"');\n}\n",
+      "icon": "Quotes"
+    }
+  ]
+}

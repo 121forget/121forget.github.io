@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "TSV 转 Markdown 表格",
+      "lang": "javascript",
+      "script": "function process(data) {\n  const text = data && typeof data.selection === 'string' ? data.selection : '';\n  const rows = text.split(/\\r\\n|\\n|\\r/).filter(line => line.trim() !== '').map(line => line.split('\\t'));\n  if (!rows.length) return text;\n  const cols = Math.max(...rows.map(r => r.length));\n  const cell = s => (s || '').replace(/\\|/g, '\\\\|').replace(/\\r?\\n/g, ' ').trim();\n  const formatRow = row => {\n    const c = row.map(cell);\n    while (c.length < cols) c.push('');\n    return '| ' + c.join(' | ') + ' |';\n  };\n  const lines = [formatRow(rows[0]), '| ' + Array(cols).fill('---').join(' | ') + ' |'];\n  for (const row of rows.slice(1)) lines.push(formatRow(row));\n  return lines.join('\\n');\n}\n",
+      "icon": "Table"
+    }
+  ]
+}

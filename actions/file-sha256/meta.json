@@ -1,0 +1,13 @@
+{
+  "name": "文件 SHA-256",
+  "description": "计算选中路径对应文件的 SHA-256 哈希值",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "Windows",
+    "PowerShell"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

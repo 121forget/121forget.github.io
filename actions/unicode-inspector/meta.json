@@ -1,0 +1,13 @@
+{
+  "name": "Unicode 检查",
+  "description": "列出每个字符的码位、可见形式、Unicode 名称和类别",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "开发",
+    "Python"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

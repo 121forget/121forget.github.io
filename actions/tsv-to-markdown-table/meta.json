@@ -1,0 +1,14 @@
+{
+  "name": "TSV 转 Markdown 表格",
+  "description": "将制表符分隔的多行文本转换为 Markdown 表格，首行作为表头并自动补齐缺失列",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "script",
+  "tags": [
+    "表格",
+    "Markdown",
+    "JavaScript"
+  ],
+  "featured": false,
+  "updated": "2026-12-28"
+}

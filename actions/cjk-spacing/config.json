@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "id": "中英文自动加空格",
+      "lang": "javascript",
+      "script": "function process(data) {\n  const text = data && typeof data.selection === 'string' ? data.selection : '';\n  const cjk = '\\u3400-\\u4DBF\\u4E00-\\u9FFF\\uF900-\\uFAFF';\n  const alnum = 'A-Za-z0-9';\n  return text\n    .replace(new RegExp(`([${cjk}])([${alnum}])`, 'g'), '$1 $2')\n    .replace(new RegExp(`([${alnum}])([${cjk}])`, 'g'), '$1 $2');\n}\n",
+      "icon": "TextAa"
+    }
+  ]
+}
