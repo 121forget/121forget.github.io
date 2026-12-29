@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "掘金搜索",
+      "url": "https://juejin.cn/search?query={{selection}}"
+    }
+  ]
+}

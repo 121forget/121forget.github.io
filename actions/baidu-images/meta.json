@@ -1,0 +1,13 @@
+{
+  "name": "百度图片",
+  "description": "选中关键词后在百度图片中搜索相关图片与壁纸素材。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "图片"
+  ],
+  "featured": false,
+  "updated": "2026-12-29"
+}

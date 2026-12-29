@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "CSDN 搜索",
+      "url": "https://so.csdn.net/so/search?q={{selection}}"
+    }
+  ]
+}

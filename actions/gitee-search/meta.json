@@ -1,0 +1,13 @@
+{
+  "name": "Gitee 搜索",
+  "description": "选中开源项目名或关键词后在 Gitee 代码托管平台搜索开源仓库。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "开发工具"
+  ],
+  "featured": false,
+  "updated": "2026-12-29"
+}

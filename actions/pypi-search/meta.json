@@ -1,0 +1,14 @@
+{
+  "name": "PyPI 搜索",
+  "description": "选中库名或关键词后在 Python 官方包索引 PyPI 中检索项目。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "开发工具",
+    "包管理"
+  ],
+  "featured": false,
+  "updated": "2026-12-29"
+}

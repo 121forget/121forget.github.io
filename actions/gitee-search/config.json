@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "Gitee 搜索",
+      "url": "https://so.gitee.com/?q={{selection}}"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "Stack Overflow 搜索",
+      "url": "https://stackoverflow.com/search?q={{selection}}"
+    }
+  ]
+}

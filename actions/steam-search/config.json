@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "Steam 搜索",
+      "url": "https://store.steampowered.com/search/?term={{selection}}"
+    }
+  ]
+}

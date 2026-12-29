@@ -1,0 +1,13 @@
+{
+  "name": "掘金搜索",
+  "description": "选中技术关键词后在掘金社区搜索文章、课程与标签。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "技术文档"
+  ],
+  "featured": false,
+  "updated": "2026-12-29"
+}

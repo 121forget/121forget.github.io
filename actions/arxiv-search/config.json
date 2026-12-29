@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "arXiv 搜索",
+      "url": "https://arxiv.org/search/?query={{selection}}&searchtype=all"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ChatGPT 提问",
+  "description": "打开 ChatGPT 新对话并将选中文本预填到输入框（需可访问 ChatGPT 的网络与登录账号）。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "site",
+  "tags": [
+    "AI",
+    "提问"
+  ],
+  "featured": false,
+  "updated": "2026-12-29"
+}

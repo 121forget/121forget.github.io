@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "PyPI 搜索",
+      "url": "https://pypi.org/search/?q={{selection}}"
+    }
+  ]
+}

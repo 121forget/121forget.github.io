@@ -1,0 +1,13 @@
+{
+  "name": "V2EX 搜索",
+  "description": "选中关键词后通过 SOV2EX 搜索引擎检索 V2EX 社区主题（国内可直接访问）。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "社区"
+  ],
+  "featured": false,
+  "updated": "2026-12-29"
+}

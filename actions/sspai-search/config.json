@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "少数派搜索",
+      "url": "https://sspai.com/search?q={{selection}}"
+    }
+  ]
+}

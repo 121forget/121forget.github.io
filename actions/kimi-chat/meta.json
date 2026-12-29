@@ -1,0 +1,13 @@
+{
+  "name": "Kimi 提问",
+  "description": "将选中文本通过 Kimi 官方预填接口带入输入框（不自动发送，确认后手动发出）。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "site",
+  "tags": [
+    "AI",
+    "提问"
+  ],
+  "featured": false,
+  "updated": "2026-12-29"
+}

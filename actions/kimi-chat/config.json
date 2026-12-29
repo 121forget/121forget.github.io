@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "Kimi 提问",
+      "url": "https://www.kimi.com/_prefill_chat?send_immediately=false&prefill_prompt={{selection}}"
+    }
+  ]
+}

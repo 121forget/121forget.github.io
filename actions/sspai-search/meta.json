@@ -1,0 +1,13 @@
+{
+  "name": "少数派搜索",
+  "description": "选中关键词后在少数派（sspai）搜索效率工具、数码与应用文章。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "效率"
+  ],
+  "featured": false,
+  "updated": "2026-12-29"
+}

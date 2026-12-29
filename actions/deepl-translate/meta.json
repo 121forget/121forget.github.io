@@ -1,0 +1,13 @@
+{
+  "name": "DeepL 英译中",
+  "description": "选中英文单词或句子后在 DeepL 自动填入并按「英语 → 中文（简体）」翻译。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "site",
+  "tags": [
+    "翻译",
+    "词典"
+  ],
+  "featured": false,
+  "updated": "2026-12-29"
+}

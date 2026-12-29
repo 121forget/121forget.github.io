@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "npm 搜索",
+      "url": "https://www.npmjs.com/search?q={{selection}}"
+    }
+  ]
+}

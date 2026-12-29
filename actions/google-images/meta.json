@@ -1,0 +1,13 @@
+{
+  "name": "Google 图片",
+  "description": "选中关键词后在 Google 图片中搜索相关图片。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "图片"
+  ],
+  "featured": false,
+  "updated": "2026-12-29"
+}

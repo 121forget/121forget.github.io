@@ -1,0 +1,14 @@
+{
+  "name": "npm 搜索",
+  "description": "选中包名或关键词后在 npm 官方仓库搜索对应的前端/Node 包。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "开发工具",
+    "包管理"
+  ],
+  "featured": false,
+  "updated": "2026-12-29"
+}

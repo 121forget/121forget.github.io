@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "通义千问提问",
+      "url": "https://www.qianwen.com/?q={{selection}}"
+    }
+  ]
+}

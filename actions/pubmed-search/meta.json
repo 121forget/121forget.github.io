@@ -1,0 +1,14 @@
+{
+  "name": "PubMed 搜索",
+  "description": "选中医学术语、疾病名或论文关键词后在 PubMed 生物医学文献库检索文献。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "学术",
+    "医学"
+  ],
+  "featured": false,
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "RFC 搜索",
+      "url": "https://www.rfc-editor.org/search/?q={{selection}}"
+    }
+  ]
+}

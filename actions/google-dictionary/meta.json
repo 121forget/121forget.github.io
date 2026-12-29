@@ -1,0 +1,13 @@
+{
+  "name": "Google 词典",
+  "description": "选中英文单词或术语后用 Google define: 词典运算符查询释义、音标与词性。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "site",
+  "tags": [
+    "翻译",
+    "词典"
+  ],
+  "featured": false,
+  "updated": "2026-12-29"
+}

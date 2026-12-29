@@ -1,0 +1,13 @@
+{
+  "name": "通义千问提问",
+  "description": "打开通义千问并把选中文本作为问题直接发送提问（注意：会自动发出，非仅预填）。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "site",
+  "tags": [
+    "AI",
+    "提问"
+  ],
+  "featured": false,
+  "updated": "2026-12-29"
+}

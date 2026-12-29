@@ -1,0 +1,13 @@
+{
+  "name": "Stack Overflow 搜索",
+  "description": "选中技术问题或关键词后在 Stack Overflow 搜索相关问题与解答。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "技术文档"
+  ],
+  "featured": false,
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "crates.io 搜索",
+  "description": "选中 crate 名称或关键词后在 Rust 官方包仓库 crates.io 搜索库。",
+  "version": "1.0.0",
+  "author": "RustyText",
+  "category": "site",
+  "tags": [
+    "搜索",
+    "开发工具",
+    "包管理"
+  ],
+  "featured": false,
+  "updated": "2026-12-29"
+}

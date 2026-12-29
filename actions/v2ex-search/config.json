@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "V2EX 搜索",
+      "url": "https://www.sov2ex.com/?q={{selection}}"
+    }
+  ]
+}

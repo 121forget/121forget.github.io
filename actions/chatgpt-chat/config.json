@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "searchers": [
+    {
+      "id": "ChatGPT 提问",
+      "url": "https://chatgpt.com/?prompt={{selection}}"
+    }
+  ]
+}
