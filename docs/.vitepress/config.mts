@@ -37,10 +37,6 @@ export default defineConfig({
     lastUpdated: { text: '最近更新' },
     socialLinks: [
       { icon: 'github', link: 'https://github.com/121forget/RustyText' }
-    ],
-    footer: {
-      message: '免费开源（GPL-3.0）· 动作版权归原作者所有',
-      copyright: 'RustyText'
-    }
+    ]
   }
 })
