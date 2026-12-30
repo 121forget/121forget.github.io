@@ -16,6 +16,7 @@ export default defineConfig({
     nav: [
       { text: '首页', link: '/' },
       { text: '动作库', link: '/actions' },
+      { text: '扩展', link: '/extensions' },
       { text: '指南', link: '/guide' }
     ],
     search: {

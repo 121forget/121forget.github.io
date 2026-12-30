@@ -230,6 +230,15 @@ onMounted(async () => {
       </div>
       <a class="rt-btn rt-btn--primary" :href="withBase('actions.html')">进入动作库</a>
     </section>
+
+    <section class="action-banner rt-card">
+      <div>
+        <span class="rt-pill">应用扩展</span>
+        <h3>按需拓展 RustyText 的能力</h3>
+        <p>在线安装「跳到编辑器」等官方扩展，或制作纯数据的本地 .rtxext 声明包，安全边界清晰。</p>
+      </div>
+      <a class="rt-btn rt-btn--ghost" :href="withBase('extensions.html')">查看扩展页</a>
+    </section>
   </div>
 </template>
 
