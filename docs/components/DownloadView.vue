@@ -8,11 +8,11 @@ const withBase = (p) => (base.endsWith('/') ? base : base + '/') + String(p).rep
 const REPO = '121forget/RustyText'
 const RELEASES_URL = `https://github.com/${REPO}/releases`
 
-const version = ref('0.5.2')
-const tag = ref('v0.5.2')
-const publishedAt = ref('2026-12-26')
-const assetSize = ref(24223886)
-const downloadUrl = ref(`https://github.com/${REPO}/releases/download/v0.5.2/RustyText-0.5.2-setup.exe`)
+const version = ref('0.6.0')
+const tag = ref('v0.6.0')
+const publishedAt = ref('2026-12-30')
+const assetSize = ref(24439294)
+const downloadUrl = ref(`https://github.com/${REPO}/releases/download/v0.6.0/RustyText-0.6.0-setup.exe`)
 const loadingRelease = ref(true)
 
 const sizeText = computed(() => `${(assetSize.value / 1024 / 1024).toFixed(1)} MB`)
@@ -28,7 +28,7 @@ const features = [
   },
   {
     title: '丰富的内置与扩展能力',
-    desc: '内置翻译、命名转换、正则、LaTeX 转 OMML、网页搜索（可指定浏览器）、Python / PowerShell / JS 脚本、AI 对话与动作组。'
+    desc: '内置翻译、命名转换、正则、LaTeX 转 OMML、网页搜索（可指定浏览器）、应用跳转、Python / PowerShell / JS 脚本、AI 对话与动作组。'
   },
   {
     title: '不打扰的使用体验',

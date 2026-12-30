@@ -9,12 +9,12 @@ const OUT_FILE = path.join(ROOT, 'docs', 'public', 'release.json')
 const REPO = process.env.RUSTYTEXT_REPO || '121forget/RustyText'
 
 const BUILTIN_FALLBACK = {
-  tag: 'v0.5.3',
-  version: '0.5.3',
-  publishedAt: '2026-12-27',
-  size: 24234630,
-  downloadUrl: `https://github.com/${REPO}/releases/download/v0.5.3/RustyText-0.5.3-setup.exe`,
-  releasesUrl: `https://github.com/${REPO}/releases/tag/v0.5.3`
+  tag: 'v0.6.0',
+  version: '0.6.0',
+  publishedAt: '2026-12-30',
+  size: 24439294,
+  downloadUrl: `https://github.com/${REPO}/releases/download/v0.6.0/RustyText-0.6.0-setup.exe`,
+  releasesUrl: `https://github.com/${REPO}/releases/tag/v0.6.0`
 }
 
 function readExisting() {
