@@ -8,11 +8,11 @@ const withBase = (p) => (base.endsWith('/') ? base : base + '/') + String(p).rep
 const REPO = '121forget/RustyText'
 const RELEASES_URL = `https://github.com/${REPO}/releases`
 
-const version = ref('0.6.0')
-const tag = ref('v0.6.0')
+const version = ref('0.6.1')
+const tag = ref('v0.6.1')
 const publishedAt = ref('2026-12-30')
-const assetSize = ref(24439294)
-const downloadUrl = ref(`https://github.com/${REPO}/releases/download/v0.6.0/RustyText-0.6.0-setup.exe`)
+const assetSize = ref(24438385)
+const downloadUrl = ref(`https://github.com/${REPO}/releases/download/v0.6.1/RustyText-0.6.1-setup.exe`)
 const loadingRelease = ref(true)
 
 const sizeText = computed(() => `${(assetSize.value / 1024 / 1024).toFixed(1)} MB`)
