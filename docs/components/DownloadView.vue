@@ -1,5 +1,5 @@
 <script setup>
-import { computed, onMounted, ref } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import ToolbarDemo from './ToolbarDemo.vue'
 
 const base = import.meta.env.BASE_URL
@@ -7,6 +7,31 @@ const withBase = (p) => (base.endsWith('/') ? base : base + '/') + String(p).rep
 
 const REPO = '121forget/RustyText'
 const RELEASES_URL = `https://github.com/${REPO}/releases`
+const NETDISK_URL = 'https://pan.quark.cn/s/b55b58bbf7a1?pwd=XYv9'
+const NETDISK_PWD = 'XYv9'
+
+const netdiskCopied = ref(false)
+let netdiskCopyTimer = null
+
+async function copyNetdiskPwd() {
+  try {
+    await navigator.clipboard.writeText(NETDISK_PWD)
+  } catch {
+    const ta = document.createElement('textarea')
+    ta.value = NETDISK_PWD
+    ta.style.position = 'fixed'
+    ta.style.opacity = '0'
+    document.body.appendChild(ta)
+    ta.select()
+    document.execCommand('copy')
+    document.body.removeChild(ta)
+  }
+  netdiskCopied.value = true
+  clearTimeout(netdiskCopyTimer)
+  netdiskCopyTimer = setTimeout(() => (netdiskCopied.value = false), 2000)
+}
+
+onBeforeUnmount(() => clearTimeout(netdiskCopyTimer))
 
 const version = ref('0.6.1')
 const tag = ref('v0.6.1')
@@ -148,7 +173,19 @@ onMounted(async () => {
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16" /></svg>
             下载 Windows 安装包
           </a>
+          <a class="rt-btn rt-btn--ghost" :href="NETDISK_URL" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a5 5 0 0 1-.9-9.9 6 6 0 0 1 11.6-1.1A4.5 4.5 0 0 1 17.5 18H7Z" /><path d="M12 12v6m0 0 2.5-2.5M12 18l-2.5-2.5" /></svg>
+            夸克网盘下载
+          </a>
           <a class="rt-btn rt-btn--ghost" :href="RELEASES_URL" target="_blank" rel="noopener">GitHub Releases</a>
+        </div>
+
+        <div class="netdisk-tip">
+          <span>夸克网盘提取码：<code>{{ NETDISK_PWD }}</code></span>
+          <button type="button" class="netdisk-copy" @click="copyNetdiskPwd">
+            {{ netdiskCopied ? '已复制' : '复制提取码' }}
+          </button>
+          <span class="netdisk-hint">GitHub 直连较慢时，可改用网盘下载</span>
         </div>
 
         <div class="dl-meta">
@@ -318,6 +355,48 @@ onMounted(async () => {
   flex-wrap: wrap;
   gap: 16px;
   font-size: 12.5px;
+  color: var(--vp-c-text-3);
+}
+
+.netdisk-tip {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--vp-c-text-2);
+}
+
+.netdisk-tip code {
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--paper-sunken);
+  border: 1px solid var(--paper-border);
+  color: var(--paper-accent-text);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.netdisk-copy {
+  padding: 2px 8px;
+  border-radius: 4px;
+  border: 1px solid var(--paper-border);
+  background: var(--paper-card);
+  color: var(--paper-text-2);
+  font-size: 12px;
+  line-height: 1.5;
+  cursor: pointer;
+  transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
+}
+
+.netdisk-copy:hover {
+  border-color: var(--paper-accent);
+  color: var(--paper-accent-text);
+  background: var(--paper-sunken);
+}
+
+.netdisk-hint {
   color: var(--vp-c-text-3);
 }
 
